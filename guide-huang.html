@@ -81,10 +81,6 @@ ul.sources li{overflow-wrap:anywhere}
 aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
 aside.note p,aside.note ul{margin:0 0 .6em}
 aside.note ul{padding-left:1.3em}
-figure.diagram{margin:28px 0}
-.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
-.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
-.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
 .table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
 .table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
@@ -142,13 +138,13 @@ aside.companion-link a{color:var(--link,#1a4f82);font-weight:600}
 .skip{color:var(--th-on-accent)}
 body{font-family:var(--th-font-body)}
 h1,h2,h3{font-family:var(--th-font-display)}
-code,.mermaid-scroll pre{font-family:var(--th-font-mono)}
+code{font-family:var(--th-font-mono)}
 h2{margin-left:0;padding-left:0;border-left:0;border-top:1px solid var(--th-signal,var(--accent));padding-top:10px}
 @media (min-width:761px){section.summary-card h2{border-top:0;padding-top:0}}
 header.hero{text-align:left;max-width:720px;margin-left:auto;margin-right:auto}
 header.hero h1,header.hero p.lede{margin-left:0}
 h1{word-break:keep-all;overflow-wrap:anywhere;font-size:var(--th-h1-size);font-weight:var(--th-h1-weight);letter-spacing:var(--th-h1-spacing);line-height:var(--th-h1-line);}
-figure img,.mermaid-scroll,.table-scroll,.lane{border-radius:var(--th-radius)}
+figure img,.table-scroll,.lane{border-radius:var(--th-radius)}
 section.summary-card{border-radius:var(--th-radius-card)}
 aside.note{border-radius:var(--th-radius-note)}
 code{border-radius:var(--th-radius-code)}
@@ -190,20 +186,7 @@ code{border-radius:var(--th-radius-code)}
 <p>最直接的差別在議事規則。12 月 1 日的眾院訪談從上午 8 時 59 分一路問到晚間 8 時 40 分（<a href="house-transcript-zh.html#p1">眾院第 1 頁</a>、<a href="house-transcript-zh.html#p252">眾院第 252 頁</a>），全程禁止錄音錄影，兩黨主席、資深議員與 20 席列席幕僚能盯著證物編號、行事曆細節與商務部許可申請連環逼問；隨行私人律師團則頻頻出聲拆分問題、援引保密特權擋下追問或要求暫停商議（<a href="house-transcript-zh.html#p4">眾院第 4 頁</a>、<a href="house-transcript-zh.html#p46">眾院第 46 頁</a>、<a href="house-transcript-zh.html#p208">眾院第 208 頁</a>）。兩天後的參院公開場截然不同：全程電視直播、每人限時 6 分至 6 分半鐘，沒有律師在旁打圓場，任何一再重複「不記得」的畫面都會立刻成為新聞焦點，兩黨議員也把火力鎖在公開問責與政治信譽攻防（<a href="senate-transcript-zh.html#turn-06">參院第 6 回合</a>、<a href="senate-transcript-zh.html#turn-18">參院第 18 回合</a>）。</p>
 <figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-hearings-timeline-zh-mobile.svg"><img src="images/fig-hearings-timeline-zh.svg" alt="2026 年 12 月輝達國會雙場作證時序與監督分工圖" width="960" height="540" loading="lazy" style="--ar-d:960/540;--ar-m:640/1138" tabindex="0" role="button" aria-label="放大圖片：2026 年 12 月輝達國會雙場作證時序與監督分工圖"></picture><figcaption>圖：2026 年 12 月 1 日眾院閉門訪談（含 140 頁原生文字與 113 頁 OCR 還原遮罩頁）至 12 月 3 日參院公開聽證（52 回合、1,527 段）之時序架構與兩院監督分工。</figcaption></figure>
 <p>場地壓力只解釋了一半。真正讓兩黨參議員在席間接連發難的，是夾在兩場之間的 12 月 2 日——輝達法務長 Tim Teter 另案赴國會作證，加上逐字稿交叉對照，逼出了黃仁勳對事實本身的前後改口。下圖整理這 48 小時內的四條說詞位移，以及尚未被物證坐實的邊界。</p>
-<figure class="diagram"><div class="mermaid-scroll" tabindex="0" role="group" aria-label="流程圖（可左右捲動）"><pre class="mermaid">flowchart TD
-    H[&quot;12/1 眾院閉門訪談 253 頁&lt;br/&gt;146 次不記得・106 次不知道・337 處塗黑&quot;] --&gt;|&quot;12/2 間隔：法務長 Tim Teter 另案作證與逐字稿流通&quot;| S[&quot;12/3 參院公開聽證 52 回合&lt;br/&gt;18 次不記得・致歉與地緣政治覺醒框架&quot;]
-    H --&gt;|&quot;閉門猜商務部列管後遭駁斥&quot;| D1[&quot;位移 1：Megaspeed 停售改口為馬來西亞拒開貨箱&quot;]
-    S --&gt; D1
-    H --&gt;|&quot;僅稱北京會面談慈善與品牌&quot;| D2[&quot;位移 2：補認 Alice Huang 赴輝達求職與在職女員工案&quot;]
-    S --&gt; D2
-    H --&gt;|&quot;原言未聽聞國安部 MSS・雙度保證全面守法&quot;| D3[&quot;位移 3：改口知曉情報需求並刪去開場全面守法句&quot;]
-    S --&gt; D3
-    H --&gt;|&quot;閉門暴露僅 10 萬顆且美國雲端拒裝&quot;| D4[&quot;位移 4：Fleet Intelligence 升格為公開防走私看板&quot;]
-    S --&gt; D4
-    D1 --&gt; B[&quot;未證實邊界：缺訪查報告・實質股權・數位鑑識與政府研究原件&quot;]
-    D2 --&gt; B
-    D3 --&gt; B
-    D4 --&gt; B</pre></div><figcaption>圖：從 12 月 1 日閉門到 12 月 3 日公開之間，雙場作證證詞位移與證據邊界因果鏈。</figcaption></figure>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-site-testimony-shifts-mobile.svg"><img src="images/fig-site-testimony-shifts.svg" alt="12/1 眾院閉門說法到 12/3 參院公開之間的四項證詞位移，共同指向未證實的證據邊界" width="860" height="621" loading="lazy" style="--ar-d:860/621;--ar-m:360/825" tabindex="0" role="button" aria-label="放大圖片：12/1 眾院閉門說法到 12/3 參院公開之間的四項證詞位移，共同指向未證實的證據邊界"></picture><figcaption>圖：從 12 月 1 日閉門到 12 月 3 日公開之間，雙場作證證詞位移與證據邊界因果鏈。</figcaption></figure>
 <hr>
 <h2 id="sec-4">閉門深究與公開翻案：四條最明顯的說詞位移</h2>
 <p>把眾院 253 頁和參院 52 回合攤開對讀，浮出來的就是四項能逐字核對的說詞位移，每一條都能在兩份譯文頁找到原文對證。</p>
@@ -234,14 +217,7 @@ code{border-radius:var(--th-radius-code)}
 <p>但問題一問到輝達該負多少查核責任，黃仁勳在參院端出一套切割說法：「漏口不是發生在輝達出貨給直接客戶，而是發生在客戶的客戶的客戶那端」（<a href="senate-transcript-zh.html#turn-08">參院第 8 回合</a>）。把這句話放回兩場問答，立刻露出兩個破口：</p>
 <ul><li><strong>終端用戶與關聯網幾乎無從查核</strong>：面對馬來西亞 <code>Speedmatrix</code>（全份眾院逐字稿僅見於第 17 頁）以及 <code>Novagate Cloud</code>、<code>Century Litong</code>、<code>Shanghai Kezhan</code> 與長江三角洲資料中心等被議員指稱與 Megaspeed 關聯的實體，黃仁勳兩場皆答不知道或不記得，甚至對 McCormick 參議員坦言<strong>「了解終端用戶非常複雜，輝達目前沒有系統能做到這件事」</strong>（<a href="house-transcript-zh.html#p17">眾院第 17 頁</a>、<a href="house-transcript-zh.html#p150">眾院第 150 頁</a>、<a href="house-transcript-zh.html#p151">眾院第 151 頁</a>、<a href="house-transcript-zh.html#p178">眾院第 178 頁</a>、<a href="senate-transcript-zh.html#turn-42">參院第 42 回合</a>）。至於新加坡營收為何一度暴增（參院指兩年由 20 億增至 230 億美元、一度佔總營收 22%，且輝達於 2025 年 10 月財季停止單獨列報新加坡），黃僅稱新加坡為開立帳單與採購實體中心，而非實體交貨目的地（<a href="house-transcript-zh.html#p141">眾院第 141 頁</a>、<a href="senate-transcript-zh.html#turn-37">參院第 37 回合</a>、<a href="senate-transcript-zh.html#turn-42">參院第 42 回合</a>）。針對參議員引述媒體或聯邦檢方資訊提到的 72 顆 Blackwell、28 台或 58 台伺服器與逾 46 億美元進口額，以及眾院 Mast 主席自行推算的近百億美元規模，因兩場均未附海關提單或經銷商帳冊，目前只能列為質詢引述與待確認金額。</li><li><strong>東南亞美國大型雲端的遠端算力盲區</strong>：比貨櫃走私更難追查的是網路遠端租賃。在眾院閉門第 219 至 222 頁，黃仁勳直白承認中國 AI 實驗室「有可能」透過位於東南亞的美國大型雲端業者（AWS、Azure、Google Cloud）遠端使用 Blackwell GPU，因為東南亞絕大多數資料中心屬於美國雲端業者，而輝達「既不知道他們的客戶是誰，也不知道他們在做什麼」（<a href="house-transcript-zh.html#p219">眾院第 219 頁</a>、<a href="house-transcript-zh.html#p222">眾院第 222 頁</a>）。兩天後在參院面對 Britt 參議員，他坦承遠端存取新加坡晶片與實體持有晶片在 AI 研發上「大致沒有差別」，但隨即把責任歸給管制設計本身，定調那是「前朝政策的刻意特徵，而非漏洞」（<a href="senate-transcript-zh.html#turn-25">參院第 25 回合</a>）。</li></ul>
 <figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-export-diversion-zh-mobile.svg"><img src="images/fig-export-diversion-zh.svg" alt="AI 晶片出口管制供應鏈分流與遠端存取合規斷點圖" width="960" height="540" loading="lazy" style="--ar-d:960/540;--ar-m:640/1138" tabindex="0" role="button" aria-label="放大圖片：AI 晶片出口管制供應鏈分流與遠端存取合規斷點圖"></picture><figcaption>圖：從輝達晶片經 OEM／ODM 組裝後，走向東南亞實體轉運與雲端遠端存取的雙重分流路徑，以及 KYC 與遙測覆蓋的三道合規斷點。</figcaption></figure>
-<figure class="diagram"><div class="mermaid-scroll" tabindex="0" role="group" aria-label="流程圖（可左右捲動）"><pre class="mermaid">flowchart TD
-    NV[&quot;輝達 GPU（Blackwell／H200 等）&quot;] --&gt;|&quot;直接出貨給伺服器系統商&quot;| OEM[&quot;OEM／ODM 與系統製造商&quot;]
-    OEM --&gt;|&quot;轉售與多層經銷&quot;| SEA[&quot;東南亞新興雲端與經銷商（如新加坡 Megaspeed）&quot;]
-    OEM --&gt;|&quot;直接部署美國雲端機房&quot;| USCLOUD[&quot;東南亞美資大型雲端（AWS／Azure／GCP）&quot;]
-    SEA --&gt;|&quot;斷點 1：未揭露關聯網與實體二次轉運&lt;br/&gt;（Speedmatrix 等實質控制未明）&quot;| CN[&quot;中國終端 AI 實驗室或資料中心&quot;]
-    USCLOUD --&gt;|&quot;斷點 2：輝達不知美資雲端終端客戶&lt;br/&gt;且美資雲端拒絕安裝 Fleet Intelligence&quot;| CN
-    SEA -.-&gt;|&quot;僅覆蓋 10 萬顆且限外國區域新興雲端&lt;br/&gt;未及於 Megaspeed 當年查核&quot;| FI[&quot;Fleet Intelligence 遙測監測&quot;]
-    NV -.-&gt;|&quot;斷點 3：300 萬顆 H200 許可申請&lt;br/&gt;被指列空殼 OEM 協力商&quot;| H200[&quot;商務部 BIS 出口許可審查&quot;]</pre></div><figcaption>圖：實體二次分流與雲端遠端存取交織的三處合規斷點（實線為算力與設備流向，虛線為監測與許可審查對該路徑的實際覆蓋邊界）。</figcaption></figure>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-site-diversion-breakpoints-mobile.svg"><img src="images/fig-site-diversion-breakpoints.svg" alt="輝達晶片經 OEM 分流至東南亞新興雲端與美資雲端再流向中國終端，以及遙測與出口許可的三處合規斷點" width="860" height="547" loading="lazy" style="--ar-d:860/547;--ar-m:360/762" tabindex="0" role="button" aria-label="放大圖片：輝達晶片經 OEM 分流至東南亞新興雲端與美資雲端再流向中國終端，以及遙測與出口許可的三處合規斷點"></picture><figcaption>圖：實體二次分流與雲端遠端存取交織的三處合規斷點（實線為算力與設備流向，虛線為監測與許可審查對該路徑的實際覆蓋邊界）。</figcaption></figure>
 <h3>參院隻字未提的眾院重磅：300 萬顆 H200 空殼申請與 50% 殺價到 25%</h3>
 <p>談到中國市場准入與美國政府互動，兩院的監督落差更明顯。參院公開場全程沒出現過一次 <code>H200</code> 或 <code>H100</code>，也沒提過 <code>25%</code> 營收許可費；這兩條卻正是 12 月 1 日眾院閉門訪談的深水區。</p>
 <p>第一條線在眾院第 165 至 167 頁。Mast 主席出示證物編號 1019，指稱輝達先前向美國商務部申請出口約 300 萬顆 H200 晶片給阿里巴巴、騰訊、百度與比亞迪時，除兩份申請外，其餘全數把被美方指為空殼假公司的 <code>Maginfra</code> 與北京 <code>New Matrix</code> 列為 OEM 協力商。黃仁勳當庭表示對此完全不知情，並確認 H200 許可申請是由法務長 Tim Teter 負責督導（<a href="house-transcript-zh.html#p165">眾院第 165 頁</a>、<a href="house-transcript-zh.html#p166">眾院第 166 頁</a>、<a href="house-transcript-zh.html#p167">眾院第 167 頁</a>）。目前兩份逐字稿均未附證物原文與輝達內部簽核紀錄，這兩家協力商究竟如何寫進申請文件仍待確認。</p>
@@ -293,17 +269,5 @@ code{border-radius:var(--th-radius-code)}
 })();
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js" integrity="sha384-WmdflGW9aGfoBdHc4rRyWzYuAjEmDwMdGdiPNacbwfGKxBW/SO6guzuQ76qjnSlr" crossorigin="anonymous" onerror="void 0"></script>
-<script>
-(function(){
-  if(typeof mermaid==='undefined')return;
-  try{
-    var dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
-    mermaid.initialize({startOnLoad:false,securityLevel:'strict',theme:dark?'dark':'default',flowchart:{useMaxWidth:false,htmlLabels:true}});
-    var p=mermaid.run({querySelector:'pre.mermaid'});
-    if(p&&p.catch){p.catch(function(){});}
-  }catch(e){}
-})();
-</script>
 </body>
 </html>
