@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1138" width="640" height="1138" style="font-family:PingFang TC, Noto Sans TC, Heiti TC, Microsoft JhengHei, sans-serif">
+  <title>黃仁勳與 Tim Teter 核心供詞對撞實算比較（手機版）</title>
+  <desc>直式對照執行長與法務長記憶迴避密度與四大供詞衝突</desc>
+  <defs>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f0a357"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="1138" fill="#0b1220"/>
+  <text x="36" y="54" fill="#f1f5f9" font-size="26" font-weight="700" text-anchor="start"><tspan x="36" dy="0">黃仁勳與 Tim Teter 核心供詞對撞實算比較</tspan></text>
+  <text x="36" y="92" fill="#cbd5e1" font-size="22" font-weight="400" text-anchor="start"><tspan x="36" dy="0">執行長記憶迴避 15 倍密度對上</tspan><tspan x="36" dy="34">法務長資訊切割術</tspan></text>
+  <rect x="36" y="146" width="568" height="250" rx="14" fill="#131e33" stroke="#60a5fa" stroke-width="2"/>
+  <text x="60" y="190" fill="#93c5fd" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">記憶迴避與不知情實算密度</tspan></text>
+  <text x="60" y="236" fill="#f1f5f9" font-size="22" font-weight="600" text-anchor="start"><tspan x="60" dy="0">黃仁勳：22.4 次每萬詞</tspan></text>
+  <rect x="60" y="250" width="480" height="20" rx="6" fill="#f0a357" stroke="#f0a357" stroke-width="1"/>
+  <text x="60" y="308" fill="#f1f5f9" font-size="22" font-weight="600" text-anchor="start"><tspan x="60" dy="0">Teter 本人：1.45 次每萬詞</tspan></text>
+  <rect x="60" y="322" width="36" height="20" rx="6" fill="#34d399" stroke="#34d399" stroke-width="1"/>
+  <text x="60" y="376" fill="#fbbf24" font-size="23" font-weight="700" text-anchor="start"><tspan x="60" dy="0">兩人不知道同為 106 次</tspan></text>
+  <text x="36" y="442" fill="#fbbf24" font-size="24" font-weight="700" text-anchor="start"><tspan x="36" dy="0">四大關鍵供詞衝突落點</tspan></text>
+  <rect x="36" y="466" width="568" height="134" rx="14" fill="#17243d" stroke="#f87171" stroke-width="2"/>
+  <text x="60" y="514" fill="#f87171" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">1. 停售 Megaspeed 時點</tspan></text>
+  <text x="60" y="562" fill="#fca5a5" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">黃仁勳答 6 月・Teter 僅確信 10 月</tspan></text>
+  <rect x="36" y="620" width="568" height="134" rx="14" fill="#17243d" stroke="#f0a357" stroke-width="2"/>
+  <text x="60" y="668" fill="#f0a357" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">2. Speedmatrix 子公司</tspan></text>
+  <text x="60" y="716" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">無自動連坐・靠人工隔日補封</tspan></text>
+  <rect x="36" y="774" width="568" height="134" rx="14" fill="#17243d" stroke="#60a5fa" stroke-width="2"/>
+  <text x="60" y="822" fill="#60a5fa" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">3. Alice Huang 轉職版本</tspan></text>
+  <text x="60" y="870" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">三套說詞互異・相關電郵未附卷</tspan></text>
+  <rect x="36" y="928" width="568" height="182" rx="14" fill="#17243d" stroke="#34d399" stroke-width="2"/>
+  <text x="60" y="976" fill="#34d399" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">4. H20 15% 費率與遙測邊界</tspan></text>
+  <text x="60" y="1024" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">法務長依三法理否決 H20 抽成</tspan></text>
+  <text x="60" y="1066" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">並點明遙測無內建追蹤且漏覆蓋</tspan></text>
+</svg>

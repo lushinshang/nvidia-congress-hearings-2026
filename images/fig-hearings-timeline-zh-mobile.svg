@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1138" width="640" height="1138" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <title>2026 年 12 月輝達國會雙場作證時序與監督分工（手機直式版）</title>
+  <desc>以直式四張卡片呈現 12/01 至 12/17 雙場國會聽證時序與分工。</desc>
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1a4f82"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#9c470b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#b42318"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#465366"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="1138" rx="12" fill="#f4f6fa"/>
+  <text x="320" y="46" font-size="26" font-weight="800" fill="#0f172a" text-anchor="middle"><tspan x="320" dy="0">2026 年 12 月輝達國會雙場</tspan><tspan x="320" dy="36">作證時序與監督分工</tspan></text>
+  <text x="320" y="118" font-size="23" font-weight="500" fill="#465366" text-anchor="middle">兩院從閉門盤查到公開問責的 48 小時連動</text>
+  <rect x="32" y="146" width="576" height="198" rx="12" fill="#eaf1f8" stroke="#1a4f82" stroke-width="1.8"/>
+  <text x="54" y="180" font-size="24" font-weight="800" fill="#1a4f82" text-anchor="start">12/01 眾院聯席閉門</text>
+  <text x="54" y="216" font-size="23" font-weight="600" fill="#0f172a" text-anchor="start">HFAC 與中共特別委員會</text>
+  <text x="54" y="252" font-size="23" font-weight="500" fill="#465366" text-anchor="start">253 頁：140 原生＋113 OCR</text>
+  <text x="54" y="288" font-size="23" font-weight="500" fill="#465366" text-anchor="start">含 337 處塗黑遮罩</text>
+  <text x="54" y="324" font-size="23" font-weight="700" fill="#1a4f82" text-anchor="start">焦點：H200 許可與 25% 議價</text>
+  <line x1="320" y1="344" x2="320" y2="368" stroke="#1a4f82" stroke-width="2.5" marker-end="url(#arr-navy)"/>
+  <rect x="32" y="370" width="576" height="198" rx="12" fill="#eaeff6" stroke="#c5d0e0" stroke-width="1.8"/>
+  <text x="54" y="404" font-size="24" font-weight="800" fill="#0f172a" text-anchor="start">12/02 關鍵間隔日</text>
+  <text x="54" y="440" font-size="23" font-weight="600" fill="#0f172a" text-anchor="start">法務長 Tim Teter 另案作證</text>
+  <text x="54" y="476" font-size="23" font-weight="500" fill="#465366" text-anchor="start">眾院訪談逐字稿內部流通</text>
+  <text x="54" y="512" font-size="23" font-weight="500" fill="#465366" text-anchor="start">參議員取得前日訊問細節</text>
+  <text x="54" y="548" font-size="23" font-weight="700" fill="#0f172a" text-anchor="start">成為隔日公開對質依據</text>
+  <line x1="320" y1="568" x2="320" y2="592" stroke="#1a4f82" stroke-width="2.5" marker-end="url(#arr-navy)"/>
+  <rect x="32" y="594" width="576" height="198" rx="12" fill="#fdf2ea" stroke="#c9651f" stroke-width="1.8"/>
+  <text x="54" y="628" font-size="24" font-weight="800" fill="#9c470b" text-anchor="start">12/03 參院銀行委員會</text>
+  <text x="54" y="664" font-size="23" font-weight="600" fill="#0f172a" text-anchor="start">全程直播公開聽證會</text>
+  <text x="54" y="700" font-size="23" font-weight="500" fill="#465366" text-anchor="start">52 回合・1,527 段非空文字</text>
+  <text x="54" y="736" font-size="23" font-weight="500" fill="#465366" text-anchor="start">23 位參議員各 6 分半鐘質詢</text>
+  <text x="54" y="772" font-size="23" font-weight="700" fill="#9c470b" text-anchor="start">焦點：說詞位移與政府問責</text>
+  <line x1="320" y1="792" x2="320" y2="816" stroke="#1a4f82" stroke-width="2.5" marker-end="url(#arr-navy)"/>
+  <rect x="32" y="818" width="576" height="198" rx="12" fill="#ffffff" stroke="#c5d0e0" stroke-width="1.8"/>
+  <text x="54" y="852" font-size="24" font-weight="800" fill="#465366" text-anchor="start">12/10–12/17 後續程序</text>
+  <text x="54" y="888" font-size="23" font-weight="600" fill="#0f172a" text-anchor="start">參院書面質詢 12/10 截止</text>
+  <text x="54" y="924" font-size="23" font-weight="500" fill="#465366" text-anchor="start">輝達須於 30 天內書面回覆</text>
+  <text x="54" y="960" font-size="23" font-weight="500" fill="#465366" text-anchor="start">表決通過 Lutnick 預備傳票</text>
+  <text x="54" y="996" font-size="23" font-weight="700" fill="#0f172a" text-anchor="start">12/17 未現身即啟動授權</text>
+  <text x="320" y="1060" font-size="23" font-weight="500" fill="#465366" text-anchor="middle"><tspan x="320" dy="0">資料基準：2026-12-01 眾院 PDF（253 頁）</tspan><tspan x="320" dy="34">與 2026-12-03 參院逐字稿（52 回合）</tspan></text>
+</svg>

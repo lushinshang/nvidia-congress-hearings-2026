@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1066" width="600" height="1066" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <title>12/1 眾院閉門 vs. 12/3 參院公開：四項核心說詞位移（手機直式版）</title>
+  <desc>直式上下對照四項核心說詞在 48 小時內的位移與記憶迴避實算數字。</desc>
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1a4f82"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#9c470b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#b42318"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#465366"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="600" height="1066" rx="12" fill="#f4f6fa"/>
+  <text x="300" y="44" font-size="25" font-weight="800" fill="#0f172a" text-anchor="middle"><tspan x="300" dy="0">12/1 眾院閉門 vs. 12/3 參院公開：</tspan><tspan x="300" dy="32">四項核心說詞位移</tspan></text>
+  <text x="300" y="108" font-size="23" font-weight="500" fill="#465366" text-anchor="middle"><tspan x="300" dy="0">從 146 次不記得轉為公開致歉，</tspan><tspan x="300" dy="28">卻在四條事實線上前後翻轉</tspan></text>
+  <rect x="30" y="156" width="540" height="86" rx="10" fill="#eaf1f8" stroke="#1a4f82" stroke-width="1.6"/>
+  <text x="48" y="188" font-size="24" font-weight="800" fill="#1a4f82" text-anchor="start">1. Megaspeed 停售理由</text>
+  <text x="48" y="222" font-size="23" font-weight="500" fill="#0f172a" text-anchor="start">閉門：3 度稱不記得並猜商務部列管</text>
+  <line x1="300" y1="242" x2="300" y2="268" stroke="#9c470b" stroke-width="2.2" marker-end="url(#arr-orange)"/>
+  <rect x="30" y="270" width="540" height="62" rx="10" fill="#fdf2ea" stroke="#c9651f" stroke-width="1.6"/>
+  <text x="48" y="309" font-size="23" font-weight="700" fill="#9c470b" text-anchor="start">公開：改稱馬來西亞拒開未拆封貨箱</text>
+  <rect x="30" y="356" width="540" height="86" rx="10" fill="#eaf1f8" stroke="#1a4f82" stroke-width="1.6"/>
+  <text x="48" y="388" font-size="24" font-weight="800" fill="#1a4f82" text-anchor="start">2. Alice Huang 與外遇防線</text>
+  <text x="48" y="422" font-size="23" font-weight="500" fill="#0f172a" text-anchor="start">閉門：稱談慈善並否認另有外遇對象</text>
+  <line x1="300" y1="442" x2="300" y2="468" stroke="#9c470b" stroke-width="2.2" marker-end="url(#arr-orange)"/>
+  <rect x="30" y="470" width="540" height="62" rx="10" fill="#fdf2ea" stroke="#c9651f" stroke-width="1.6"/>
+  <text x="48" y="509" font-size="23" font-weight="700" fill="#9c470b" text-anchor="start">公開：補認曾求職並認在職女員工案</text>
+  <rect x="30" y="556" width="540" height="86" rx="10" fill="#eaf1f8" stroke="#1a4f82" stroke-width="1.6"/>
+  <text x="48" y="588" font-size="24" font-weight="800" fill="#1a4f82" text-anchor="start">3. 中國國安部與守法宣示</text>
+  <text x="48" y="622" font-size="23" font-weight="500" fill="#0f172a" text-anchor="start">閉門：稱未聽聞國安部且雙度認全面守法</text>
+  <line x1="300" y1="642" x2="300" y2="668" stroke="#9c470b" stroke-width="2.2" marker-end="url(#arr-orange)"/>
+  <rect x="30" y="670" width="540" height="62" rx="10" fill="#fdf2ea" stroke="#c9651f" stroke-width="1.6"/>
+  <text x="48" y="709" font-size="23" font-weight="700" fill="#9c470b" text-anchor="start">公開：改口了解並自開場白刪全面守法句</text>
+  <rect x="30" y="756" width="540" height="86" rx="10" fill="#eaf1f8" stroke="#1a4f82" stroke-width="1.6"/>
+  <text x="48" y="788" font-size="24" font-weight="800" fill="#1a4f82" text-anchor="start">4. Fleet Intelligence 覆蓋</text>
+  <text x="48" y="822" font-size="23" font-weight="500" fill="#0f172a" text-anchor="start">閉門：僅 10 萬顆且美國雲端絕不安裝</text>
+  <line x1="300" y1="842" x2="300" y2="868" stroke="#9c470b" stroke-width="2.2" marker-end="url(#arr-orange)"/>
+  <rect x="30" y="870" width="540" height="62" rx="10" fill="#fdf2ea" stroke="#c9651f" stroke-width="1.6"/>
+  <text x="48" y="909" font-size="23" font-weight="700" fill="#9c470b" text-anchor="start">公開：升格防走私四大支柱看板未提上限</text>
+  <rect x="30" y="956" width="540" height="84" rx="10" fill="#eaeff6" stroke="#c5d0e0" stroke-width="1.2"/>
+  <text x="300" y="990" font-size="23" font-weight="700" fill="#0f172a" text-anchor="middle"><tspan x="300" dy="0">記憶迴避實算：眾院「不記得」146 次／</tspan><tspan x="300" dy="30">「不知道」106 次 → 參院 18 次／26 次</tspan></text>
+</svg>

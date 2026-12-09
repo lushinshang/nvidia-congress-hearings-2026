@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <title>AI 晶片供應鏈雙重分流路徑與三道合規斷點</title>
+  <desc>呈現輝達晶片經 OEM/ODM 分流至東南亞新興雲端與美資大型雲端的過程，以及實體轉運、遠端存取與 H200 許可申請三道合規斷點。</desc>
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1a4f82"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#9c470b"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#b42318"/>
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#465366"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="540" rx="12" fill="#f4f6fa"/>
+  <text x="480" y="38" font-size="23" font-weight="800" fill="#0f172a" text-anchor="middle">AI 晶片供應鏈雙重分流路徑與三道合規斷點</text>
+  <text x="480" y="64" font-size="16" font-weight="500" fill="#465366" text-anchor="middle">整合 12/1 眾院與 12/3 參院證詞揭露之實體轉運、遠端存取與許可盲區</text>
+  <rect x="22" y="84" width="322" height="74" rx="10" fill="#eaf1f8" stroke="#1a4f82" stroke-width="1.8"/>
+  <text x="183" y="112" font-size="16" font-weight="800" fill="#1a4f82" text-anchor="middle">輝達（Nvidia）高階 GPU 晶片</text>
+  <text x="183" y="140" font-size="16" font-weight="500" fill="#0f172a" text-anchor="middle">Blackwell（B200／B300）・H200・H20</text>
+  <line x1="344" y1="121" x2="376" y2="121" stroke="#1a4f82" stroke-width="2" marker-end="url(#arr-navy)"/>
+  <rect x="378" y="84" width="216" height="74" rx="10" fill="#ffffff" stroke="#c5d0e0" stroke-width="1.6"/>
+  <text x="486" y="126" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">OEM／ODM 伺服器系統商</text>
+  <line x1="174" y1="158" x2="174" y2="188" stroke="#b42318" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arr-red)"/>
+  <rect x="22" y="190" width="304" height="94" rx="10" fill="#fef3f2" stroke="#b42318" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="174" y="218" font-size="16" font-weight="800" fill="#b42318" text-anchor="middle">斷點 3：300 萬顆 H200 出口許可申請</text>
+  <text x="174" y="246" font-size="16" font-weight="500" fill="#0f172a" text-anchor="middle"><tspan x="174" dy="0">被指列空殼協力商 Maginfra／</tspan><tspan x="174" dy="22">New Matrix 待核實</tspan></text>
+  <path d="M 432 158 L 432 174 L 468 174 L 468 190" fill="none" stroke="#1a4f82" stroke-width="2" marker-end="url(#arr-navy)"/>
+  <path d="M 538 158 L 538 174 L 775 174 L 775 190" fill="none" stroke="#1a4f82" stroke-width="2" marker-end="url(#arr-navy)"/>
+  <rect x="340" y="192" width="268" height="72" rx="10" fill="#ffffff" stroke="#c5d0e0" stroke-width="1.6"/>
+  <text x="474" y="220" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">東南亞新興雲端與經銷商</text>
+  <text x="474" y="246" font-size="16" font-weight="500" fill="#465366" text-anchor="middle">例如註冊於新加坡之 Megaspeed</text>
+  <rect x="22" y="318" width="304" height="92" rx="10" fill="#fdf2ea" stroke="#c9651f" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="174" y="346" font-size="16" font-weight="700" fill="#9c470b" text-anchor="middle">Fleet Intelligence 遙測監測</text>
+  <text x="174" y="374" font-size="16" font-weight="500" fill="#0f172a" text-anchor="middle"><tspan x="174" dy="0">僅 10 萬顆且限東南亞新興雲端・</tspan><tspan x="174" dy="22">未查 Megaspeed</tspan></text>
+  <path d="M 174 318 L 174 298 L 376 298 L 376 266" fill="none" stroke="#9c470b" stroke-width="1.8" stroke-dasharray="4,4" marker-end="url(#arr-orange)"/>
+  <rect x="626" y="192" width="300" height="72" rx="10" fill="#ffffff" stroke="#c5d0e0" stroke-width="1.6"/>
+  <text x="776" y="220" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">東南亞美資大型雲端機房</text>
+  <text x="776" y="246" font-size="16" font-weight="500" fill="#465366" text-anchor="middle">AWS／Azure／Google Cloud</text>
+  <line x1="474" y1="264" x2="474" y2="308" stroke="#b42318" stroke-width="2" marker-end="url(#arr-red)"/>
+  <rect x="344" y="310" width="264" height="100" rx="10" fill="#fef3f2" stroke="#b42318" stroke-width="1.6"/>
+  <text x="476" y="338" font-size="16" font-weight="800" fill="#b42318" text-anchor="middle"><tspan x="476" dy="0">斷點 1：實體二次轉運與</tspan><tspan x="476" dy="22">關聯網未明</tspan></text>
+  <text x="476" y="384" font-size="16" font-weight="500" fill="#0f172a" text-anchor="middle"><tspan x="476" dy="0">Speedmatrix 等未明・</tspan><tspan x="476" dy="20">稱無系統追終端</tspan></text>
+  <line x1="776" y1="264" x2="776" y2="308" stroke="#b42318" stroke-width="2" marker-end="url(#arr-red)"/>
+  <rect x="632" y="310" width="294" height="100" rx="10" fill="#fef3f2" stroke="#b42318" stroke-width="1.6"/>
+  <text x="779" y="338" font-size="16" font-weight="800" fill="#b42318" text-anchor="middle"><tspan x="779" dy="0">斷點 2：遠端存取等同實體</tspan><tspan x="779" dy="22">且未知終端客戶</tspan></text>
+  <text x="779" y="390" font-size="16" font-weight="500" fill="#0f172a" text-anchor="middle">美資雲端絕不允許安裝監測軟體</text>
+  <path d="M 476 410 L 476 466" fill="none" stroke="#b42318" stroke-width="2" marker-end="url(#arr-red)"/>
+  <path d="M 779 410 L 779 440 L 660 440 L 660 466" fill="none" stroke="#b42318" stroke-width="2" marker-end="url(#arr-red)"/>
+  <rect x="344" y="468" width="582" height="52" rx="10" fill="#eaeff6" stroke="#c5d0e0" stroke-width="1.8"/>
+  <text x="635" y="500" font-size="17" font-weight="800" fill="#0f172a" text-anchor="middle">中國終端 AI 實驗室或資料中心（流向物證仍待查核）</text>
+</svg>

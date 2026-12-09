@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>兩張國會逐字稿，48 小時內的四次改口：黃仁勳 2026 年 12 月眾參兩院作證深度導讀</title>
+<meta name="description" content="比對 2026 年 12 月 1 日美國聯邦眾議院聯席閉門宣誓訪談（253 頁，含 113 頁 OCR 還原與 337 處塗黑遮罩）與 12 月 3 日聯邦參議院銀行委員會公開聽證會（52 回合、1,527 段），追蹤 Megaspeed 停售翻案、Fleet Intelligence 覆蓋落差、300 萬顆 H200 申請案與單方證詞紅線。">
+<meta property="og:url" content="https://lushinshang.github.io/nvidia-congress-hearings-2026/guide-huang.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="兩張國會逐字稿，48 小時內的四次改口：黃仁勳 2026 年 12 月眾參兩院作證深度導讀">
+<meta property="og:description" content="比對 2026 年 12 月 1 日美國聯邦眾議院聯席閉門宣誓訪談（253 頁，含 113 頁 OCR 還原與 337 處塗黑遮罩）與 12 月 3 日聯邦參議院銀行委員會公開聽證會（52 回合、1,527 段），追蹤 Megaspeed 停售翻案、Fleet Intelligence 覆蓋落差、300 萬顆 H200 申請案與單方證詞紅線。">
+<meta property="og:image" content="https://lushinshang.github.io/nvidia-congress-hearings-2026/images/og-hero-huang.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="輝達執行長黃仁勳 2026 年 12 月美國國會雙場作證深度導讀封面圖">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="兩張國會逐字稿，48 小時內的四次改口：黃仁勳 2026 年 12 月眾參兩院作證深度導讀">
+<meta name="twitter:description" content="比對 2026 年 12 月 1 日美國聯邦眾議院聯席閉門宣誓訪談（253 頁，含 113 頁 OCR 還原與 337 處塗黑遮罩）與 12 月 3 日聯邦參議院銀行委員會公開聽證會（52 回合、1,527 段），追蹤 Megaspeed 停售翻案、Fleet Intelligence 覆蓋落差、300 萬顆 H200 申請案與單方證詞紅線。">
+<meta name="twitter:image" content="https://lushinshang.github.io/nvidia-congress-hearings-2026/images/og-hero-huang.jpg">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+
+.cross-bar{background:var(--surface,#101724);border-bottom:1px solid var(--line,#1d2535)}
+.cross-bar-inner{max-width:1120px;margin:0 auto;padding:8px 16px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.cross-bar a{display:inline-block;padding:5px 11px;border-radius:999px;font-size:13px;text-decoration:none;border:1px solid var(--line,#1d2535);color:var(--ink,#e5ecf6);background:var(--bg,#090e17);white-space:nowrap}
+.cross-bar a[aria-current="page"]{background:var(--accent,#e58e3c);color:var(--on-accent,#090e17);border-color:var(--accent,#e58e3c);font-weight:700}
+.cross-bar a:hover,.cross-bar a:focus-visible{border-color:var(--accent,#e58e3c)}
+nav.toc{min-width:0;max-width:100%;overflow-x:auto}
+[id^="sec-"]{scroll-margin-top:96px}
+aside.companion-link{margin:14px 0 22px;font-size:14.5px;line-height:1.65;overflow-wrap:anywhere}
+aside.companion-link a{color:var(--link,#1a4f82);font-weight:600}
+</style>
+<style data-theme>
+/* theme: briefing-dark */
+:root{--bg:#f3f5f8;--surface:#ffffff;--ink:#0f172a;--muted:#465366;--line:#d6dde8;--accent:#c9651f;--accent-ink:#a34a08;--note:#eaeff6;--code:#e4eaf3;--link:#1a4f82;--card:#f7f9fc;--card-line:#cdd6e4;--shadow:0 12px 32px rgba(11,19,36,.08);--th-signal:#c9651f;--th-on-accent:#0f172a;--th-font-body:"PingFang TC","Hiragino Sans CNS","Noto Sans TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,sans-serif;--th-font-display:"PingFang TC","Hiragino Sans CNS","Noto Sans TC","Microsoft JhengHei",-apple-system,BlinkMacSystemFont,sans-serif;--th-font-mono:ui-monospace,"SF Mono",Menlo,Monaco,Consolas,monospace;--th-radius:10px;--th-radius-card:12px;--th-radius-note:8px;--th-radius-code:5px;--th-h2-bar-w:1px;--th-h1-size:clamp(1.5rem,1.1rem + 1.9vw,2.55rem);--th-h1-weight:800;--th-h1-spacing:-0.012em;--th-h1-line:1.28;}
+@media (prefers-color-scheme: dark){:root{--bg:#090e17;--surface:#101724;--ink:#e5ecf6;--muted:#93a4bc;--line:#1d2535;--accent:#e58e3c;--accent-ink:#f0a357;--note:#121b2b;--code:#182336;--link:#7eb8ee;--card:#121a29;--card-line:#2a3446;--shadow:0 14px 38px rgba(0,0,0,.46);--th-signal:#e58e3c;--th-on-accent:#090e17;}}
+.skip{color:var(--th-on-accent)}
+body{font-family:var(--th-font-body)}
+h1,h2,h3{font-family:var(--th-font-display)}
+code,.mermaid-scroll pre{font-family:var(--th-font-mono)}
+h2{margin-left:0;padding-left:0;border-left:0;border-top:1px solid var(--th-signal,var(--accent));padding-top:10px}
+@media (min-width:761px){section.summary-card h2{border-top:0;padding-top:0}}
+header.hero{text-align:left;max-width:720px;margin-left:auto;margin-right:auto}
+header.hero h1,header.hero p.lede{margin-left:0}
+h1{word-break:keep-all;overflow-wrap:anywhere;font-size:var(--th-h1-size);font-weight:var(--th-h1-weight);letter-spacing:var(--th-h1-spacing);line-height:var(--th-h1-line);}
+figure img,.mermaid-scroll,.table-scroll,.lane{border-radius:var(--th-radius)}
+section.summary-card{border-radius:var(--th-radius-card)}
+aside.note{border-radius:var(--th-radius-note)}
+code{border-radius:var(--th-radius-code)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="cross-bar" role="navigation" aria-label="全站頁面與逐字稿雙向導覽"><div class="cross-bar-inner"><a href="index.html">三場交叉導讀</a><a href="guide-huang.html" aria-current="page">黃仁勳雙場導讀</a><a href="house-transcript-zh.html">12/1 黃仁勳眾院 253 頁</a><a href="teter-transcript-zh.html">12/2 Tim Teter 眾院 183 頁</a><a href="senate-transcript-zh.html">12/3 黃仁勳參院 52 回合</a></div></div>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="三十秒版">重點</a></li><li><a href="#sec-2" title="專有名詞與關鍵人物速查">速查</a></li><li><a href="#sec-3" title="146 次「不記得」與 48 小時後的四次改口">雙場結構</a></li><li><a href="#sec-4" title="閉門深究與公開翻案：四條最明顯的說詞位移">四大位移</a></li><li><a href="#sec-5" title="供應鏈分流、雲端盲區與 25% 許可費議價">分流與議價</a></li><li><a href="#sec-6" title="政治問責、單方證詞與無法證實的未知邊界">問責與紅線</a></li><li><a href="#sec-7" title="製作說明">製作說明</a></li><li><a href="#sec-8" title="來源清單">來源</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">深度導讀</p>
+<h1>兩張國會逐字稿，48 小時內的四次改口：黃仁勳 2026 年 12 月眾參兩院作證深度導讀</h1>
+<p class="lede">拆解 253 頁閉門訪談與 52 回合公開聽證的證詞位移、Megaspeed 分流疑雲、25% 許可費議價與尚未證實的證據邊界</p>
+<p class="byline">整理：2026-12-09　資料截至 2026-12-09</p>
+</header>
+<main id="main">
+<aside class="note companion-link" aria-label="延伸三場交叉導讀導引"><strong>雙向延伸讀本：</strong>本頁聚焦 12/1 黃仁勳眾院閉門（253 頁）與 12/3 參院公開（52 回合）之說詞位移。若要進一步比對隔日 12/2 輝達法務長 Tim Teter 宣誓供詞、72 小時回饋鏈與合規斷層，請閱讀<a href="index.html">《黃仁勳 × 法務長 Tim Teter 三場交叉導讀》</a>或直查站內 <a href="teter-transcript-zh.html">Tim Teter 183 頁完整繁中譯文</a>；譯文內每個被引用頁碼亦皆可點擊「↩」按鈕直接回跳對應導讀章節。</aside><article>
+<aside class="note"><p>本導讀的分析、整理、翻譯與圖表皆由 AI 模型協作完成，不是人類分析，也沒有經過人工逐句校稿。</p></aside>
+<p>完整譯文對照：<a href="house-transcript-zh.html">12/1 眾議院閉門作證 253 頁全文譯本</a>｜<a href="senate-transcript-zh.html">12/3 參議院公開聽證 52 回合全文譯本</a></p>
+<section class="summary-card" aria-labelledby="sec-1">
+<h2 id="sec-1">三十秒版</h2>
+<ol class="takeaways"><li><strong>記憶頻率與口徑在 48 小時內劇烈切換</strong>：2026 年 12 月 1 日眾議院閉門訪談 253 頁裡，黃仁勳回答「我不記得」達 146 次、「我不知道」106 次，合計覆蓋過半頁數；12 月 3 日在參議院公開轉播聽證會上，「不記得」驟降至 18 次，改以主動致歉與「地緣政治覺醒」應對（<a href="house-transcript-zh.html#p27">眾院第 27 頁</a>、<a href="senate-transcript-zh.html#turn-04">參院第 4 回合</a>）。</li><li><strong>四項核心事實出現跨場翻轉或補認</strong>：Megaspeed 內部停售原因從閉門「不知情、誤猜商務部列管」，48 小時後在參院改口為「2025 年 6 月馬來西亞訪查遭拒開未拆封貨箱」；對中國國安部（MSS）認知從「未曾聽聞」變「已有所了解」；北京與 Alice Huang 會面從談慈善補認「曾赴輝達求職」；公開開場聲明更刪除眾院版「遵守所有出口管制法」宣示（<a href="house-transcript-zh.html#p172">眾院第 172 頁</a>、<a href="senate-transcript-zh.html#turn-10">參院第 10 回合</a>、<a href="senate-transcript-zh.html#turn-12">參院第 12 回合</a>）。</li><li><strong>兩院議程錯位揭露不同關鍵拼圖</strong>：眾院閉門緊咬 300 萬顆 H200 許可申請列空殼協力商、<code>Fleet Intelligence</code> 僅追蹤 10 萬顆 GPU（圖形與 AI 運算晶片）且美國大型雲端絕不安裝，以及休會後自承與川普總統就 H200 出口許可費從 50% 議價至 15%、最終接受 25%（<a href="house-transcript-zh.html#p165">眾院第 165 頁</a>、<a href="house-transcript-zh.html#p166">眾院第 166 頁</a>、<a href="house-transcript-zh.html#p223">眾院第 223 頁</a>、<a href="house-transcript-zh.html#p224">眾院第 224 頁</a>、<a href="house-transcript-zh.html#p234">眾院第 234 頁</a>）；參院則零次提及 H200 與 25% 議價，轉而表決通過預備授權傳喚商務部長 Howard Lutnick（<a href="senate-transcript-zh.html#turn-50">參院第 50 回合</a>）。</li><li><strong>多項關鍵主張仍缺乏獨立物證佐證</strong>：包含拒開貨箱實地訪查報告、Megaspeed 關聯企業最終股權與實際出貨總額（20 億、46 億或近百億美元說法並陳）、上海共室裝置數位鑑識結果，以及行政部門替輝達董事會背書的「研究」原件，目前均停留在單方口頭證詞或未知邊界（<a href="house-transcript-zh.html#p51">眾院第 51 頁</a>、<a href="senate-transcript-zh.html#turn-28">參院第 28 回合</a>）。</li></ol>
+<hr>
+</section>
+<h2 id="sec-2">專有名詞與關鍵人物速查</h2>
+<p>進入逐頁比對前，先把兩場作證反覆出現的美國監管機關、技術術語與關鍵角色整理成直覺速查表，讀起後續攻防就不用一直回頭翻找。</p>
+<h3>國會委員會與文件機制</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">術語／機構</th><th scope="col">功能與兩場角色</th></tr></thead><tbody><tr><td data-label="術語／機構">HFAC 與中共特別委員會</td><td data-label="功能與兩場角色">眾議院外交事務委員會（House Foreign Affairs Committee）主管對外軍售與國安法源，美中戰略競爭特別委員會專責對中戰略風險。12 月 1 日的「閉門宣誓訪談（Transcribed Interview）」沒有電視直播、由議員與幕僚輪番連續追問近 12 小時，作證不實同樣適用聯邦不實陳述罪（18 U.S.C. 1001）與偽證罪（<a href="house-transcript-zh.html#p1">眾院第 1 頁</a>、<a href="house-transcript-zh.html#p8">眾院第 8 頁</a>）。</td></tr><tr><td data-label="術語／機構">參議院銀行、住房與都市事務委員會</td><td data-label="功能與兩場角色">美國出口管制核心法源《出口管制改革法》（ECRA）的參院主管委員會，由主席 Tim Scott 參議員（R-SC）與首席少數黨議員 Elizabeth Warren 參議員（D-MA）主導，每位參議員限時 6 分至 6 分 30 秒公開質詢（<a href="senate-transcript-zh.html#turn-02">參院第 2 回合</a>、<a href="senate-transcript-zh.html#turn-06">參院第 6 回合</a>、<a href="senate-transcript-zh.html#turn-18">參院第 18 回合</a>）。</td></tr><tr><td data-label="術語／機構">塗黑遮罩（<code>[塗黑遮罩 / REDACTED]</code>）與 OCR 還原頁</td><td data-label="功能與兩場角色">眾院公布的 253 頁 PDF 中，有 113 頁因委員會套用遮罩而呈點陣影像並經 OCR 還原、共含 337 處塗黑遮罩（遮蔽 20 席列席幕僚姓名、89 處發問人標記與 14 處句中遮罩）；未塗黑的 140 頁則具原生文字層，兩者決定哪些問答能歸屬到特定幕僚或媒體出處（<a href="house-transcript-zh.html#p2">眾院第 2 頁</a>、<a href="house-transcript-zh.html#p38">眾院第 38 頁</a>）。</td></tr></tbody></table></div>
+<h3>出口管制與晶片合規名詞</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">術語／代號</th><th scope="col">功能與兩場角色</th></tr></thead><tbody><tr><td data-label="術語／代號">BIS 與 ECRA</td><td data-label="功能與兩場角色">美國商務部工業與安全局（Bureau of Industry and Security）負責執行《出口管制改革法》，決定哪一款高階運算晶片不得銷往中國或須經事前許可；下轄出口執法辦公室（OEE）專責查緝走私，外國直接產品規則（FDPR）把只要用到美國技術或軟體製造的海外晶片也納入美國管轄（<a href="house-transcript-zh.html#p57">眾院第 57 頁</a>、<a href="house-transcript-zh.html#p191">眾院第 191 頁</a>）。</td></tr><tr><td data-label="術語／代號">實體清單與禁售名單</td><td data-label="功能與兩場角色">實體清單（Entity List）是美國政府發布的黑名單，列入後供貨須先取得難度極高的許可；禁售名單（No-sell / Stop-ship list）則是輝達法務與出口合規團隊內部的止血閘門，一旦列管即停止出貨，不需等商務部先動手（<a href="house-transcript-zh.html#p117">眾院第 117 頁</a>、<a href="house-transcript-zh.html#p172">眾院第 172 頁</a>）。</td></tr><tr><td data-label="術語／代號">OEM／ODM 與二次分流</td><td data-label="功能與兩場角色">輝達把 GPU 晶片賣給戴爾、美超微（Supermicro）等原始設備或設計製造商（OEM／ODM）組裝成伺服器；伺服器賣給新加坡或馬來西亞雲端客戶後，再被轉賣、拆機運往中國或透過網路遠端租給中國團隊使用，即稱為二次分流（Secondary diversion）（<a href="house-transcript-zh.html#p50">眾院第 50 頁</a>、<a href="senate-transcript-zh.html#turn-08">參院第 8 回合</a>）。</td></tr><tr><td data-label="術語／代號">NCP 與新興雲端</td><td data-label="功能與兩場角色">輝達雲端合作夥伴（NCP）指獲得認證並優先配貨算力卡的雲端租賃業者（如註冊於新加坡的 Megaspeed）；新興雲端（Neoclouds）指近年專營 AI GPU 算力出租、規模不如 AWS／Azure／Google Cloud 的中小型雲端商（<a href="house-transcript-zh.html#p41">眾院第 41 頁</a>、<a href="house-transcript-zh.html#p223">眾院第 223 頁</a>）。</td></tr><tr><td data-label="術語／代號">Fleet Intelligence</td><td data-label="功能與兩場角色">機群智慧監測功能，輝達在伺服器軟體層部署的遙測工具，主打可回報 GPU 運作位置與健康狀態、輔助偵測異常跨區移動，是黃仁勳在參院公開場主推的防走私四大支柱之一（<a href="house-transcript-zh.html#p223">眾院第 223 頁</a>、<a href="senate-transcript-zh.html#turn-04">參院第 4 回合</a>）。</td></tr><tr><td class="k" data-label="術語／代號">晶片世代序列</td><td data-label="功能與兩場角色">H100 與針對中國降規的 H800 屬 Hopper 架構早期世代；H20 是在 2023 年管制後再降階供中市場的型號（2025 年 4 月再遭禁售）；H200 為大容量記憶體升級版；Blackwell（含 B200／B300）為接替世代；Vera Rubin 則是黃仁勳在眾院稱已進入量產出貨的新一代架構（<a href="house-transcript-zh.html#p82">眾院第 82 頁</a>、<a href="house-transcript-zh.html#p126">眾院第 126 頁</a>）。</td></tr></tbody></table></div>
+<h3>兩場關鍵人物檔案</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">人物／職務</th><th scope="col">兩場角色與核心爭議點</th></tr></thead><tbody><tr><td data-label="人物／職務">黃仁勳（Jensen Huang）</td><td data-label="兩場角色與核心爭議點">輝達共同創辦人暨執行長，12 月 1 日在私人律師 Joshua Levy 與輝達公司律師 Lance Wade 等人陪同下應訊，12 月 3 日獨自於參院公開席宣誓作證（<a href="house-transcript-zh.html#p4">眾院第 4 頁</a>、<a href="senate-transcript-zh.html#turn-03">參院第 3 回合</a>）。</td></tr><tr><td data-label="人物／職務">Alice Huang（黃樂）</td><td data-label="兩場角色與核心爭議點">前 Megaspeed 業務發展高階主管（行事曆與部分內部往來受追問是否實質主導公司），黃仁勳承認與她於 2024 年下半年至 2025 年底或 2026 年初發生三至四次性關係，且 2025 年年中她於新加坡遭當局拘留時曾致電向黃仁勳求助（<a href="house-transcript-zh.html#p33">眾院第 33 頁</a>、<a href="house-transcript-zh.html#p138">眾院第 138 頁</a>）。</td></tr><tr><td data-label="人物／職務">Tim Teter（法務長）</td><td data-label="兩場角色與核心爭議點">輝達法務長，2026 年 12 月初新設合規長前，是黃仁勳 60 名直屬高階主管中唯一專責合規職能者，督導約 50 人的出口合規團隊（全公司約 42,000 名員工）；本人亦曾於 12 月 2 日另場國會作證，參院多次引述其證詞（<a href="house-transcript-zh.html#p60">眾院第 60 頁</a>、<a href="senate-transcript-zh.html#turn-42">參院第 42 回合</a>）。</td></tr><tr><td data-label="人物／職務">Howard Lutnick、Mast 與 Moolenaar</td><td data-label="兩場角色與核心爭議點">Lutnick 為美國商務部長，參院因質疑其反覆改口是否出席 12 月 17 日聽證會而動議預備傳票；Mast 眾議員為 HFAC 主席，Moolenaar 眾議員為中共特別委員會主席，兩人共同主導 12 月 1 日聯席閉門訊問（<a href="house-transcript-zh.html#p1">眾院第 1 頁</a>、<a href="senate-transcript-zh.html#turn-05">參院第 5 回合</a>）。</td></tr></tbody></table></div>
+<hr>
+<h2 id="sec-3">146 次「不記得」與 48 小時後的四次改口</h2>
+<p>翻開 2026 年 12 月 1 日美國眾議院聯席委員會的閉門宣誓訪談紀錄，最先浮上來的是一連串記憶空白。253 頁逐字稿裡，<strong>「我不記得」及其變體出現了 146 次（橫跨 90 頁，佔總頁數 35.6%），「我不知道」也有 106 次（涵蓋 66 頁）</strong>，兩者聯集覆蓋超過半數（128 頁）紀錄；到了第 27 頁，發問幕僚甚至當場追問黃仁勳是不是有記憶障礙（<a href="house-transcript-zh.html#p27">眾院第 27 頁</a>）。</p>
+<p>短短 48 小時後，12 月 3 日黃仁勳坐進參議院銀行委員會公開聽證會的轉播鏡頭前，「我不記得」驟降到 18 次（集中於 7 個回合）。取而代之的，是主動承認違反公司行為準則、向家人與員工致歉，並反覆訴諸「過去 30 年只看工程、最近才看清地緣政治」這套說法（<a href="senate-transcript-zh.html#turn-04">參院第 4 回合</a>、<a href="senate-transcript-zh.html#turn-23">參院第 23 回合</a>）。</p>
+<p>相隔不過一天，同一位執行長的應答姿態為何判若兩人？</p>
+<p>最直接的差別在議事規則。12 月 1 日的眾院訪談從上午 8 時 59 分一路問到晚間 8 時 40 分（<a href="house-transcript-zh.html#p1">眾院第 1 頁</a>、<a href="house-transcript-zh.html#p252">眾院第 252 頁</a>），全程禁止錄音錄影，兩黨主席、資深議員與 20 席列席幕僚能盯著證物編號、行事曆細節與商務部許可申請連環逼問；隨行私人律師團則頻頻出聲拆分問題、援引保密特權擋下追問或要求暫停商議（<a href="house-transcript-zh.html#p4">眾院第 4 頁</a>、<a href="house-transcript-zh.html#p46">眾院第 46 頁</a>、<a href="house-transcript-zh.html#p208">眾院第 208 頁</a>）。兩天後的參院公開場截然不同：全程電視直播、每人限時 6 分至 6 分半鐘，沒有律師在旁打圓場，任何一再重複「不記得」的畫面都會立刻成為新聞焦點，兩黨議員也把火力鎖在公開問責與政治信譽攻防（<a href="senate-transcript-zh.html#turn-06">參院第 6 回合</a>、<a href="senate-transcript-zh.html#turn-18">參院第 18 回合</a>）。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-hearings-timeline-zh-mobile.svg"><img src="images/fig-hearings-timeline-zh.svg" alt="2026 年 12 月輝達國會雙場作證時序與監督分工圖" width="960" height="540" loading="lazy" style="--ar-d:960/540;--ar-m:640/1138" tabindex="0" role="button" aria-label="放大圖片：2026 年 12 月輝達國會雙場作證時序與監督分工圖"></picture><figcaption>圖：2026 年 12 月 1 日眾院閉門訪談（含 140 頁原生文字與 113 頁 OCR 還原遮罩頁）至 12 月 3 日參院公開聽證（52 回合、1,527 段）之時序架構與兩院監督分工。</figcaption></figure>
+<p>場地壓力只解釋了一半。真正讓兩黨參議員在席間接連發難的，是夾在兩場之間的 12 月 2 日——輝達法務長 Tim Teter 另案赴國會作證，加上逐字稿交叉對照，逼出了黃仁勳對事實本身的前後改口。下圖整理這 48 小時內的四條說詞位移，以及尚未被物證坐實的邊界。</p>
+<figure class="diagram"><div class="mermaid-scroll" tabindex="0" role="group" aria-label="流程圖（可左右捲動）"><pre class="mermaid">flowchart TD
+    H[&quot;12/1 眾院閉門訪談 253 頁&lt;br/&gt;146 次不記得・106 次不知道・337 處塗黑&quot;] --&gt;|&quot;12/2 間隔：法務長 Tim Teter 另案作證與逐字稿流通&quot;| S[&quot;12/3 參院公開聽證 52 回合&lt;br/&gt;18 次不記得・致歉與地緣政治覺醒框架&quot;]
+    H --&gt;|&quot;閉門猜商務部列管後遭駁斥&quot;| D1[&quot;位移 1：Megaspeed 停售改口為馬來西亞拒開貨箱&quot;]
+    S --&gt; D1
+    H --&gt;|&quot;僅稱北京會面談慈善與品牌&quot;| D2[&quot;位移 2：補認 Alice Huang 赴輝達求職與在職女員工案&quot;]
+    S --&gt; D2
+    H --&gt;|&quot;原言未聽聞國安部 MSS・雙度保證全面守法&quot;| D3[&quot;位移 3：改口知曉情報需求並刪去開場全面守法句&quot;]
+    S --&gt; D3
+    H --&gt;|&quot;閉門暴露僅 10 萬顆且美國雲端拒裝&quot;| D4[&quot;位移 4：Fleet Intelligence 升格為公開防走私看板&quot;]
+    S --&gt; D4
+    D1 --&gt; B[&quot;未證實邊界：缺訪查報告・實質股權・數位鑑識與政府研究原件&quot;]
+    D2 --&gt; B
+    D3 --&gt; B
+    D4 --&gt; B</pre></div><figcaption>圖：從 12 月 1 日閉門到 12 月 3 日公開之間，雙場作證證詞位移與證據邊界因果鏈。</figcaption></figure>
+<hr>
+<h2 id="sec-4">閉門深究與公開翻案：四條最明顯的說詞位移</h2>
+<p>把眾院 253 頁和參院 52 回合攤開對讀，浮出來的就是四項能逐字核對的說詞位移，每一條都能在兩份譯文頁找到原文對證。</p>
+<h3>位移一：Megaspeed 為什麼被列入禁售名單？</h3>
+<p>這兩場作證裡被點名最多次的單一企業，是註冊在新加坡的 Megaspeed——眾院出現 181 次（57 頁），參院出現 97 次（21 回合）（<a href="house-transcript-zh.html#p17">眾院第 17 頁</a>、<a href="senate-transcript-zh.html#turn-06">參院第 6 回合</a>）。</p>
+<p>眾院調出的時間軸緊湊得驚人：問答紀錄指出，中資遊戲商 7Road 的新加坡子公司由 Alice Huang 接手更名為 Megaspeed；在美國商務部 2023 年 10 月 17 日預告擴大出口管制後，2023 年 10 月 31 日註冊 Swiftdata、11 月 10 日（管制 11 月 17 日生效前一週；該頁紀錄曾誤植為 2017 年）完成股權移轉，僅隔四天就在 2023 年 11 月 14 日獲列輝達優先雲端合作夥伴（<a href="house-transcript-zh.html#p41">眾院第 41 頁</a>、<a href="house-transcript-zh.html#p42">眾院第 42 頁</a>、<a href="house-transcript-zh.html#p43">眾院第 43 頁</a>）。對此，黃仁勳單方辯稱行銷名單審核只要 15 分鐘，並確認 Megaspeed 擁有阿里巴巴等客戶、未知悉背後股權移轉史（該組問答部分頁面屬 OCR 還原並含塗黑遮罩）；到了參院才補充，當時曾查驗過對方的土地、電力與廠房等設施（<a href="house-transcript-zh.html#p46">眾院第 46 頁</a>、<a href="house-transcript-zh.html#p118">眾院第 118 頁</a>、<a href="house-transcript-zh.html#p119">眾院第 119 頁</a>、<a href="senate-transcript-zh.html#turn-24">參院第 24 回合</a>）。</p>
+<p>真正劇烈的翻轉落在「為何後來停售」這題。12 月 1 日眾院閉門會上，中共特別委員會主席 John Moolenaar 連番追問輝達為何把 Megaspeed 放進內部禁售名單，黃仁勳在三個不同時段都說不記得或不知情，甚至一度推論「我相信是因為他們被列入了實體清單，而且商務部調查引發關切」。Moolenaar 主席當場駁斥，指出商務部近期才將 Megaspeed 列管，輝達內部禁售早在那之前便已實施。黃仁勳隨即改稱法務長應該很清楚，休會回來後依然重申不記得原因——<strong>整份 253 頁眾院紀錄裡，一次也沒有提過「貨箱」</strong>（<a href="house-transcript-zh.html#p117">眾院第 117 頁</a>、<a href="house-transcript-zh.html#p170">眾院第 170 頁</a>、<a href="house-transcript-zh.html#p172">眾院第 172 頁</a>、<a href="house-transcript-zh.html#p183">眾院第 183 頁</a>）。</p>
+<p>兩天後的參院聽證會上，黃仁勳面對 Rounds 與 Cortez Masto 兩位參議員質詢，卻突然端出具體細節：2025 年 6 月輝達出口合規團隊赴馬來西亞現場訪查時，對方不讓人員查看部分未拆封貨箱，法務長 Tim Teter 獲報後下令停售（<a href="senate-transcript-zh.html#turn-10">參院第 10 回合</a>、<a href="senate-transcript-zh.html#turn-20">參院第 20 回合</a>）。共和黨 Ricketts 參議員立刻抓住這個時間差當庭對質（問句中誤將週二眾院訪談說成週一），黃仁勳只得承認自己是在眾院閉門作證後的兩天內「剛得知」這項原因（<a href="senate-transcript-zh.html#turn-27">參院第 27 回合</a>）。</p>
+<aside class="note"><p>重點：「拒開未拆封貨箱」仍缺第三方物證——兩場作證都未提出馬來西亞實地訪查報告、訪查人員姓名或拒開貨箱清冊；而從美國商務部 2025 年 5 月調閱銷售紀錄到最終列管之間相隔約 18 個月，輝達何時正式通報 BIS 至今仍是未解缺口（<a href="house-transcript-zh.html#p144">眾院第 144 頁</a>、<a href="senate-transcript-zh.html#turn-10">參院第 10 回合</a>）。</p></aside>
+<h3>位移二：Alice Huang 求職案與「無其他婚外情」防線鬆動</h3>
+<p>國會追問 Alice Huang，因為這段關係直接踩在跨國合規與安全許可的交叉點上。依兩場自承拼出來的時序，黃仁勳 2023 年底在新加坡活動經銷售介紹認識她，2024 年下半年至 2025 年底或 2026 年初發生三至四次性關係（上海與北京各一次），正好橫跨 2025 年 6 月公司停售 Megaspeed 的節點。此事對妻子、董事會、員工與發言人 John Rizzo 全未揭露（導致發言人 2026 年 10 月末對媒體稱互動並無異常），直到 2026 年年中依循法務長建議才切斷往來（<a href="house-transcript-zh.html#p33">眾院第 33 頁</a>、<a href="house-transcript-zh.html#p34">眾院第 34 頁</a>、<a href="house-transcript-zh.html#p136">眾院第 136 頁</a>、<a href="senate-transcript-zh.html#turn-09">參院第 9 回合</a>）。真正讓議員拉高警覺的還有兩件事：2024 年上海共室期間，他曾因入睡或離房將存有非公開業務資料的手機與筆電留在同房；2025 年年中 Alice Huang 在新加坡遭當局拘留並扣留護照時曾致電向他求助，他轉問 Tim Teter 後，由法務長致電美國商務部 BIS 次長 Kessler 探詢（<a href="house-transcript-zh.html#p36">眾院第 36 頁</a>、<a href="house-transcript-zh.html#p138">眾院第 138 頁</a>、<a href="senate-transcript-zh.html#turn-06">參院第 6 回合</a>）。</p>
+<p>眾院閉門紀錄裡還有兩道刻意收緊的口風，48 小時後在參院接連鬆動。先是 2026 年 5 月美方代表團離京後，輝達團隊帶已從 Megaspeed 離職的 Alice Huang 到北京文華東方酒店見面——黃仁勳在眾院只說那場會面是「慶祝她展開新階段」，聊她在中國做慈善、社區服務與藝術贊助的建議（<a href="house-transcript-zh.html#p146">眾院第 146 頁</a>、<a href="house-transcript-zh.html#p147">眾院第 147 頁</a>）。到了參院第 42 回合，McCormick 參議員引述相關逐字稿與前日資訊追問她是否曾赴輝達求職且法務長介入，黃仁勳才首度證實確在離職之後、自己通報了 Tim Teter，並安排團隊聽簡報評估後決定不予聘用（<a href="senate-transcript-zh.html#turn-42">參院第 42 回合</a>）。</p>
+<p>另一道是外遇對象範圍。眾院閉門時，Mast 主席多次追問後要求黃仁勳明確回答 2023 年至今是否與 Alice Huang 以外的任何女性發生過婚外情，黃仁勳答「沒有」，律師也在第 208 頁攔阻追問其他對象的配偶姓名（<a href="house-transcript-zh.html#p40">眾院第 40 頁</a>、<a href="house-transcript-zh.html#p208">眾院第 208 頁</a>）。兩天後在參院，Kennedy 參議員直接點出黃仁勳曾與輝達一名在職高階女員工發生婚外性關係，黃仁勳當場承認「是的，我確實有。……我違反了行為準則」，並與參議員對該名女員工目前仍在職或已離職各執一詞（<a href="senate-transcript-zh.html#turn-17">參院第 17 回合</a>、<a href="senate-transcript-zh.html#turn-27">參院第 27 回合</a>）。雖然紀錄並未明定這段關係的發生年份，<strong>眾院閉門時守住的「僅此一人」說法，已在公開聽證中明顯動搖</strong>。</p>
+<h3>位移三：中國國安部（MSS）與開場白的「全面守法」宣示</h3>
+<p>前兩項位移還能用內部回報時間差來解釋，這兩條卻是白紙黑字的直接衝突。12 月 1 日眾院問到中國國家安全部是否對輝達晶片感興趣時，黃仁勳先連答「我不記得」（該頁屬 OCR 還原並含塗黑遮罩），第 103 頁更在主席 Moolenaar 錯愕質疑下承認自己沒聽過這個部會（<a href="house-transcript-zh.html#p21">眾院第 21 頁</a>、<a href="house-transcript-zh.html#p103">眾院第 103 頁</a>）。48 小時後，他在參院開場主動說當然知道中國與各強權都想取得最精密 AI 晶片，隨即在民主黨 Reed 參議員質詢時被當庭點出與週二眾院證詞前後矛盾；稍後面對 Kennedy 參議員追問時，他又改口「我已經了解國安部」（<a href="senate-transcript-zh.html#turn-04">參院第 4 回合</a>、<a href="senate-transcript-zh.html#turn-09">參院第 9 回合</a>、<a href="senate-transcript-zh.html#turn-17">參院第 17 回合</a>）。</p>
+<p>同樣從開場白裡消失的，還有全面合規的保證句。眾院閉門第 13 與第 14 頁，黃仁勳兩度明言堅信輝達已經並持續遵守所有美國國安與出口管制法律；到了參院公開第 4 回合，<strong>這兩句話從預備宣讀的聲明中被拿掉</strong>，改為強調「設立團隊協助確保公司遵守法律」（官網書面證詞未取得全文，此處依現場宣讀內容與 Warner 參議員質詢對照）。Warner 參議員當場點出這處刪減，黃仁勳解釋是想多留時間補充內容，但在 Cortez Masto 參議員隨後追問下，又口頭改回「輝達在所有時候都完全遵守出口管制規則」（<a href="house-transcript-zh.html#p13">眾院第 13 頁</a>、<a href="house-transcript-zh.html#p14">眾院第 14 頁</a>、<a href="senate-transcript-zh.html#turn-04">參院第 4 回合</a>、<a href="senate-transcript-zh.html#turn-12">參院第 12 回合</a>、<a href="senate-transcript-zh.html#turn-20">參院第 20 回合</a>）。</p>
+<h3>位移四：Fleet Intelligence 的「旗艦支柱」與閉門三道上限</h3>
+<p>不少只看參院公開聽證轉播的讀者，容易把 <code>Fleet Intelligence</code>（機群智慧監測功能）當成輝達已普遍部署的防走私天網——因為黃仁勳在參院第 4 回合把它擺進開場主動報告，Crapo 參議員也譽為防堵外流四大支柱之一（<a href="senate-transcript-zh.html#turn-04">參院第 4 回合</a>、<a href="senate-transcript-zh.html#turn-08">參院第 8 回合</a>）。</p>
+<p>但翻回兩天前的眾院閉門紀錄，幕僚其實早把這套工具拆解過一輪（全份眾院紀錄出現 16 次、涵蓋 9 頁），逼出三個在參院公開場完全沒被說出口的技術邊界：</p>
+<ol class="takeaways"><li><strong>總部署僅約 10 萬顆 GPU，且美國大型雲端商絕不接受</strong>：黃仁勳在眾院第 223 至 225 頁承認，該監測軟體只對東南亞的外國區域性新興雲端業者強制安裝，美國大型雲端業者（AWS、Azure、Google Cloud）根本不可能讓輝達在他們的機房安裝監控軟體，而英國、法國、日本與韓國的新興雲端同樣未強制導入（<a href="house-transcript-zh.html#p212">眾院第 212 頁</a>、<a href="house-transcript-zh.html#p223">眾院第 223 頁</a>、<a href="house-transcript-zh.html#p225">眾院第 225 頁</a>）。</li><li><strong>未用於 Megaspeed 查核，且自承追蹤恐生資安漏洞</strong>：黃仁勳在眾院第 211 頁直接警示晶片追蹤非常棘手、可能製造網路資安破口；第 29 頁被問到查核 Megaspeed 時是否動用位置追蹤技術，他回答不記得；第 224 頁更遭幕僚質疑直至訪談前一週才正式下達東南亞強制安裝時限（黃稱自 2025 年起已逐步測試穩定性）（<a href="house-transcript-zh.html#p29">眾院第 29 頁</a>、<a href="house-transcript-zh.html#p211">眾院第 211 頁</a>、<a href="house-transcript-zh.html#p224">眾院第 224 頁</a>）。</li></ol>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-testimony-shifts-zh-mobile.svg"><img src="images/fig-testimony-shifts-zh.svg" alt="12 月 1 日眾院閉門與 12 月 3 日參院公開關鍵說詞位移圖" width="960" height="540" loading="lazy" style="--ar-d:960/540;--ar-m:600/1066" tabindex="0" role="button" aria-label="放大圖片：12 月 1 日眾院閉門與 12 月 3 日參院公開關鍵說詞位移圖"></picture><figcaption>圖：48 小時內四項核心議題在眾院閉門與參院公開聽證之間的實質說詞位移。</figcaption></figure>
+<div class="table-scroll wide" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">比較項目</th><th scope="col">12/1 眾院閉門（253 頁）</th><th scope="col">12/3 參院公開（52 回合）</th><th scope="col">證據與可信度備註</th></tr></thead><tbody><tr><td data-label="比較項目">不記得／不知道語句</td><td data-label="12/1 眾院閉門（253 頁）">146 次（90 頁）／106 次（66 頁）</td><td data-label="12/3 參院公開（52 回合）">18 次（7 回合）／26 次（16 回合）</td><td data-label="證據與可信度備註">依原文實算；參院含另有變體</td></tr><tr><td data-label="比較項目">Megaspeed 停售原因</td><td data-label="12/1 眾院閉門（253 頁）">稱不記得並誤猜商務部列管（<a href="house-transcript-zh.html#p172">第 172 頁</a>）</td><td data-label="12/3 參院公開（52 回合）">改稱馬來西亞拒開未拆封貨箱（<a href="senate-transcript-zh.html#turn-10">第 10 回合</a>）</td><td data-label="證據與可信度備註">黃單方轉述，兩場均缺訪查報告</td></tr><tr><td data-label="比較項目">Alice 北京會面與外遇</td><td data-label="12/1 眾院閉門（253 頁）">稱談慈善、否認另有外遇（<a href="house-transcript-zh.html#p40">第 40 頁</a>）</td><td data-label="12/3 參院公開（52 回合）">補認求職與在職高階女員工案（<a href="senate-transcript-zh.html#turn-17">第 17 回合</a>、<a href="senate-transcript-zh.html#turn-42">第 42 回合</a>）</td><td data-label="證據與可信度備註">求職案係議員引述逐字稿追問（前日相關作證原文未附卷，依黃當庭自承採信）；離職否各執一詞</td></tr><tr><td data-label="比較項目">Fleet Intelligence</td><td data-label="12/1 眾院閉門（253 頁）">僅 10 萬顆、限東南亞新興雲端（<a href="house-transcript-zh.html#p223">第 223 頁</a>、<a href="house-transcript-zh.html#p224">第 224 頁</a>）</td><td data-label="12/3 參院公開（52 回合）">列為防走私四大支柱看板（<a href="senate-transcript-zh.html#turn-04">第 4 回合</a>、<a href="senate-transcript-zh.html#turn-08">第 8 回合</a>）</td><td data-label="證據與可信度備註">參院略去美國雲端拒裝與資安風險</td></tr></tbody></table></div>
+<hr>
+<h2 id="sec-5">供應鏈分流、雲端盲區與 25% 許可費議價</h2>
+<p>說詞翻案以外，兩場逐字稿拼起來還畫出了一張比單一場次完整得多的灰色地帶地圖：在東南亞，實體晶片經由多層轉賣與雲端盲區流向中國算力需求；在華府，輝達則與美國行政部門私下談判中國市場的出口價格。</p>
+<h3>實體分流與「客戶的客戶的客戶」防線</h3>
+<p>黃仁勳對晶片走私的公開定調轉了好幾個彎。眾院 Mast 主席在第 15 至 17 頁調出他在 2025 年 4 至 5 月公開場合稱「非法轉運只是假新聞與華為宣傳」「沒有轉運證據」的紀錄，逼得他先改口「看到相關報導、並不否認」（該頁含 OCR 還原與遮罩），到了參院首輪便直接向 Scott 主席說「遺憾地，確實相信搭載輝達晶片的電腦正被走私」（<a href="house-transcript-zh.html#p15">眾院第 15 頁</a>、<a href="house-transcript-zh.html#p16">眾院第 16 頁</a>、<a href="house-transcript-zh.html#p17">眾院第 17 頁</a>、<a href="senate-transcript-zh.html#turn-06">參院第 6 回合</a>）。他也舉出輝達合規團隊曾向美國司法部與執法機關提供證據，最終促成包含系統商共同創辦人在內的三名人士因涉嫌非法轉運約 5.1 億美元晶片至中國而被起訴（<a href="house-transcript-zh.html#p66">眾院第 66 頁</a>、<a href="senate-transcript-zh.html#turn-08">參院第 8 回合</a>）。</p>
+<p>但問題一問到輝達該負多少查核責任，黃仁勳在參院端出一套切割說法：「漏口不是發生在輝達出貨給直接客戶，而是發生在客戶的客戶的客戶那端」（<a href="senate-transcript-zh.html#turn-08">參院第 8 回合</a>）。把這句話放回兩場問答，立刻露出兩個破口：</p>
+<ul><li><strong>終端用戶與關聯網幾乎無從查核</strong>：面對馬來西亞 <code>Speedmatrix</code>（全份眾院逐字稿僅見於第 17 頁）以及 <code>Novagate Cloud</code>、<code>Century Litong</code>、<code>Shanghai Kezhan</code> 與長江三角洲資料中心等被議員指稱與 Megaspeed 關聯的實體，黃仁勳兩場皆答不知道或不記得，甚至對 McCormick 參議員坦言<strong>「了解終端用戶非常複雜，輝達目前沒有系統能做到這件事」</strong>（<a href="house-transcript-zh.html#p17">眾院第 17 頁</a>、<a href="house-transcript-zh.html#p150">眾院第 150 頁</a>、<a href="house-transcript-zh.html#p151">眾院第 151 頁</a>、<a href="house-transcript-zh.html#p178">眾院第 178 頁</a>、<a href="senate-transcript-zh.html#turn-42">參院第 42 回合</a>）。至於新加坡營收為何一度暴增（參院指兩年由 20 億增至 230 億美元、一度佔總營收 22%，且輝達於 2025 年 10 月財季停止單獨列報新加坡），黃僅稱新加坡為開立帳單與採購實體中心，而非實體交貨目的地（<a href="house-transcript-zh.html#p141">眾院第 141 頁</a>、<a href="senate-transcript-zh.html#turn-37">參院第 37 回合</a>、<a href="senate-transcript-zh.html#turn-42">參院第 42 回合</a>）。針對參議員引述媒體或聯邦檢方資訊提到的 72 顆 Blackwell、28 台或 58 台伺服器與逾 46 億美元進口額，以及眾院 Mast 主席自行推算的近百億美元規模，因兩場均未附海關提單或經銷商帳冊，目前只能列為質詢引述與待確認金額。</li><li><strong>東南亞美國大型雲端的遠端算力盲區</strong>：比貨櫃走私更難追查的是網路遠端租賃。在眾院閉門第 219 至 222 頁，黃仁勳直白承認中國 AI 實驗室「有可能」透過位於東南亞的美國大型雲端業者（AWS、Azure、Google Cloud）遠端使用 Blackwell GPU，因為東南亞絕大多數資料中心屬於美國雲端業者，而輝達「既不知道他們的客戶是誰，也不知道他們在做什麼」（<a href="house-transcript-zh.html#p219">眾院第 219 頁</a>、<a href="house-transcript-zh.html#p222">眾院第 222 頁</a>）。兩天後在參院面對 Britt 參議員，他坦承遠端存取新加坡晶片與實體持有晶片在 AI 研發上「大致沒有差別」，但隨即把責任歸給管制設計本身，定調那是「前朝政策的刻意特徵，而非漏洞」（<a href="senate-transcript-zh.html#turn-25">參院第 25 回合</a>）。</li></ul>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-export-diversion-zh-mobile.svg"><img src="images/fig-export-diversion-zh.svg" alt="AI 晶片出口管制供應鏈分流與遠端存取合規斷點圖" width="960" height="540" loading="lazy" style="--ar-d:960/540;--ar-m:640/1138" tabindex="0" role="button" aria-label="放大圖片：AI 晶片出口管制供應鏈分流與遠端存取合規斷點圖"></picture><figcaption>圖：從輝達晶片經 OEM／ODM 組裝後，走向東南亞實體轉運與雲端遠端存取的雙重分流路徑，以及 KYC 與遙測覆蓋的三道合規斷點。</figcaption></figure>
+<figure class="diagram"><div class="mermaid-scroll" tabindex="0" role="group" aria-label="流程圖（可左右捲動）"><pre class="mermaid">flowchart TD
+    NV[&quot;輝達 GPU（Blackwell／H200 等）&quot;] --&gt;|&quot;直接出貨給伺服器系統商&quot;| OEM[&quot;OEM／ODM 與系統製造商&quot;]
+    OEM --&gt;|&quot;轉售與多層經銷&quot;| SEA[&quot;東南亞新興雲端與經銷商（如新加坡 Megaspeed）&quot;]
+    OEM --&gt;|&quot;直接部署美國雲端機房&quot;| USCLOUD[&quot;東南亞美資大型雲端（AWS／Azure／GCP）&quot;]
+    SEA --&gt;|&quot;斷點 1：未揭露關聯網與實體二次轉運&lt;br/&gt;（Speedmatrix 等實質控制未明）&quot;| CN[&quot;中國終端 AI 實驗室或資料中心&quot;]
+    USCLOUD --&gt;|&quot;斷點 2：輝達不知美資雲端終端客戶&lt;br/&gt;且美資雲端拒絕安裝 Fleet Intelligence&quot;| CN
+    SEA -.-&gt;|&quot;僅覆蓋 10 萬顆且限外國區域新興雲端&lt;br/&gt;未及於 Megaspeed 當年查核&quot;| FI[&quot;Fleet Intelligence 遙測監測&quot;]
+    NV -.-&gt;|&quot;斷點 3：300 萬顆 H200 許可申請&lt;br/&gt;被指列空殼 OEM 協力商&quot;| H200[&quot;商務部 BIS 出口許可審查&quot;]</pre></div><figcaption>圖：實體二次分流與雲端遠端存取交織的三處合規斷點（實線為算力與設備流向，虛線為監測與許可審查對該路徑的實際覆蓋邊界）。</figcaption></figure>
+<h3>參院隻字未提的眾院重磅：300 萬顆 H200 空殼申請與 50% 殺價到 25%</h3>
+<p>談到中國市場准入與美國政府互動，兩院的監督落差更明顯。參院公開場全程沒出現過一次 <code>H200</code> 或 <code>H100</code>，也沒提過 <code>25%</code> 營收許可費；這兩條卻正是 12 月 1 日眾院閉門訪談的深水區。</p>
+<p>第一條線在眾院第 165 至 167 頁。Mast 主席出示證物編號 1019，指稱輝達先前向美國商務部申請出口約 300 萬顆 H200 晶片給阿里巴巴、騰訊、百度與比亞迪時，除兩份申請外，其餘全數把被美方指為空殼假公司的 <code>Maginfra</code> 與北京 <code>New Matrix</code> 列為 OEM 協力商。黃仁勳當庭表示對此完全不知情，並確認 H200 許可申請是由法務長 Tim Teter 負責督導（<a href="house-transcript-zh.html#p165">眾院第 165 頁</a>、<a href="house-transcript-zh.html#p166">眾院第 166 頁</a>、<a href="house-transcript-zh.html#p167">眾院第 167 頁</a>）。目前兩份逐字稿均未附證物原文與輝達內部簽核紀錄，這兩家協力商究竟如何寫進申請文件仍待確認。</p>
+<p>第二條線在眾院第 201 至 207 頁與第 234 頁之間急轉直下。針對 2025 年 12 月允許 H200 先運回美國查驗再出口中國並繳交 25% 費用的政策，黃仁勳起初在 Meeks 首席議員幕僚長達 7 頁的連續追問中堅稱「這不是營收分潤協議，是商務部依法撰寫的普遍性查驗許可費法規」，還說自己從未想過提出異議或進行談判（<a href="house-transcript-zh.html#p201">眾院第 201 頁</a>、<a href="house-transcript-zh.html#p203">眾院第 203 頁</a>）。但就在一次休會過後，私人律師 Joshua Levy 主動開口請黃仁勳澄清是否曾就費率談判，黃仁勳隨即把實話說出口：<strong>川普總統一開始開價 50%，他覺得太高而建議降為 15%，最後川普拍板 25%，他接受了</strong>（第 234 與第 248 頁屬 OCR 還原並含塗黑遮罩；<a href="house-transcript-zh.html#p234">眾院第 234 頁</a>、<a href="house-transcript-zh.html#p248">眾院第 248 頁</a>）。</p>
+<aside class="note"><p>重點：300 萬顆 H200 申請案列空殼協力商，以及總統親自從 50% 開價、15% 還價到拍板 25% 的議價紀錄，在參院公開聽證會的質詢中全程零提及。</p></aside>
+<hr>
+<h2 id="sec-6">政治問責、單方證詞與無法證實的未知邊界</h2>
+<p>除了晶片流向與費率談判，這兩場聽證也直接碰觸美國行政部門與輝達公司治理。議題一跨進白宮政治互動、部長傳票與機密研究，讀逐字稿時就更得劃清一條線：哪些是已確認的議事與自承事實，哪些是欠缺物證的單方說詞。</p>
+<h3>政商往來、復職黑箱與參院傳票戰</h3>
+<p>在兩院裡，兩黨議員反覆追查黃仁勳與白宮高層的非正式溝通鏈：他與川普總統及商務部長 Howard Lutnick 往來密切，橢圓形辦公室會面與獨自接聽總統電話不留筆記，日常使用 Google Messenger 通訊會例行刪除訊息、甚至將部分聯絡人設為自動刪除，且不記得是否刪過與總統或部長的訊息（<a href="house-transcript-zh.html#p75">眾院第 75 頁</a>、<a href="house-transcript-zh.html#p76">眾院第 76 頁</a>、<a href="house-transcript-zh.html#p77">眾院第 77 頁</a>）。議員同時攤開捐款與出訪清單：黃仁勳確認輝達曾捐款川普就職典禮 100 萬美元、輝達董事會決定捐款白宮宴會廳 2,500 萬美元，他並於 2026 年 5 月應川普邀約登上空軍一號隨團訪京；但他嚴詞否認捐款與 H200 放行之間有任何利益交換，並稱北京行與國宴均未討論出口管制（<a href="house-transcript-zh.html#p79">眾院第 79 頁</a>、<a href="house-transcript-zh.html#p80">眾院第 80 頁</a>、<a href="house-transcript-zh.html#p148">眾院第 148 頁</a>、<a href="house-transcript-zh.html#p236">眾院第 236 頁</a>、<a href="house-transcript-zh.html#p242">眾院第 242 頁</a>、<a href="senate-transcript-zh.html#turn-16">參院第 16 回合</a>、<a href="senate-transcript-zh.html#turn-22">參院第 22 回合</a>）。</p>
+<p>更核心的治理疑點，是「離職／停職約 11 天至兩週後復職」（兩場對時長出現 <code>11 days</code> 與 <code>2 weeks</code> 兩種口徑）背後究竟發生過什麼事。黃仁勳證實停職期間曾與川普通話兩次，並由副總統 Vance 主動致電表示行政部門願意向輝達董事會保證他「不構成國安風險且沒有不法行為」；但在參院與眾院追問下，他也承認 <strong>FBI 或任何美國執法機關從未就此事訊問過他或查驗過他的電子設備</strong>，且連川普在 CNBC 所說讓他洗清嫌疑的那份「研究（study）」內容是什麼都不知道（<a href="house-transcript-zh.html#p188">眾院第 188 頁</a>、<a href="house-transcript-zh.html#p189">眾院第 189 頁</a>、<a href="senate-transcript-zh.html#turn-12">參院第 12 回合</a>、<a href="senate-transcript-zh.html#turn-43">參院第 43 回合</a>）。</p>
+<p>參議院公開場的結尾因此直奔強制問責：</p>
+<ul><li><strong>預備授權傳喚商務部長 Lutnick</strong>：共和黨 Thom Tillis 參議員因質疑 Lutnick 一度反悔出席 12 月 17 日聽證會，動議預先授權發出傳票；在同黨 Bernie Moreno 參議員質疑紙本與口頭版本落差後，Scott 主席隨即宣讀更新版修正條文——「僅在 Lutnick 未於 17 日現身時授權主席發出傳票」——並獲 Warren 與 Kennedy 等兩黨議員口頭表決無異議通過（<a href="senate-transcript-zh.html#turn-05">參院第 5 回合</a>、<a href="senate-transcript-zh.html#turn-44">參院第 44 回合</a>、<a href="senate-transcript-zh.html#turn-45">參院第 45 回合</a>、<a href="senate-transcript-zh.html#turn-50">參院第 50 回合</a>、<a href="senate-transcript-zh.html#turn-52">參院第 52 回合</a>）。</li><li><strong>追加戰線與董事會問責</strong>：參院場還新增了幾條眾院未深挖的線索——Banks 參議員揭露輝達當年收購以色列網通廠 Mellanox 時曾與中共簽署「不將關鍵技術遷回美國」的非公開協議（黃辯稱以色列研發規模由 2,500 人增至約 7,000 人），並指稱輝達據報花費 500 萬美元僱用說客反對《GAIN AI 法案》（黃稱不記得相關批評言論）（<a href="senate-transcript-zh.html#turn-29">參院第 29 回合</a>）；Alsobrooks 參議員則追問 2022 年 SEC（美國證管會）和解與現行會計調查（<a href="senate-transcript-zh.html#turn-37">參院第 37 回合</a>）。最終 Ricketts 參議員提議傳喚輝達全體董事會成員，主席 Scott 與 Warren 首席議員皆表態不反對，委員會並限定全體參議員於 12 月 10 日前提出書面質詢、輝達於 30 天內書面答覆（<a href="senate-transcript-zh.html#turn-27">參院第 27 回合</a>、<a href="senate-transcript-zh.html#turn-52">參院第 52 回合</a>）。</li></ul>
+<h3>讀懂兩份逐字稿的四道「不可逾越證據紅線」</h3>
+<p>這兩份合計超過 9.7 萬英文字的一手紀錄資訊量極大，但引用其中任何結論前，得先看清四處尚未被證實的邊界：</p>
+<ol class="takeaways"><li><strong>檔案形態與轉錄限制</strong>：眾院 253 頁中有 113 頁屬含塗黑遮罩之點陣影像（共 337 處遮罩，涵蓋 20 席幕僚名單、89 處發問標記與 14 處句中遮罩），經 OCR 還原後偶有字形細微誤差，且第 253 頁證人確認書呈空白未簽署狀態；參院紀錄則由自動語音轉錄生成（偶見如將 <code>unbiased</code> 轉錄為 <code>biased</code> 之類同音誤差），而官網書面證詞全文未取得，僅能比對口頭宣讀內容與議員引述（<a href="house-transcript-zh.html#p2">眾院第 2 頁</a>、<a href="house-transcript-zh.html#p253">眾院第 253 頁</a>、<a href="senate-transcript-zh.html#turn-01">參院第 1 回合</a>、<a href="senate-transcript-zh.html#turn-21">參院第 21 回合</a>）。</li><li><strong>記憶空白、保密特權與自動刪訊</strong>：上百次「不記得」「不知道」、律師以保密特權阻擋追問 2024 年為何與 Tim Teter 談論 Megaspeed 股權，加上不留會談筆記與自動刪除訊息的習慣，讓高層內部決策動機保留了大量空白（<a href="house-transcript-zh.html#p44">眾院第 44 頁</a>、<a href="house-transcript-zh.html#p46">眾院第 46 頁</a>）。</li><li><strong>兩場皆缺第三方物證的原檔</strong>：包含馬來西亞拒開貨箱實地訪查報告、Megaspeed 關聯實體的經銷帳冊與真實總額（20 億、46 億與近百億說法並存）、上海與深圳流向案的海關提單、300 萬顆 H200 許可申請表原件，以及第 143 頁那份沒有輝達標誌與 Bates 編碼的新加坡營收分析出處爭議，全部缺少獨立第三方檔案在卷（<a href="house-transcript-zh.html#p51">眾院第 51 頁</a>、<a href="house-transcript-zh.html#p143">眾院第 143 頁</a>）。</li><li><strong>政府內部判斷黑箱</strong>：安全許可究竟是否由公司代填且屬何等級、商務部為何疑隔 18 個月才跟進列管 Megaspeed、以及白宮與副總統保證黃仁勳無違法行為的「研究」根據為何，均未隨這兩份國會紀錄公開（<a href="house-transcript-zh.html#p31">眾院第 31 頁</a>、<a href="senate-transcript-zh.html#turn-20">參院第 20 回合</a>、<a href="senate-transcript-zh.html#turn-43">參院第 43 回合</a>）。</li></ol>
+<div class="table-scroll wide" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">訊息類型</th><th scope="col">兩場逐字稿可確認程度</th><th scope="col">閱讀與引用應有保留</th><th scope="col">代表出處</th></tr></thead><tbody><tr><td data-label="訊息類型">議員宣讀與表決紀錄</td><td data-label="兩場逐字稿可確認程度">可高度確認（屬公開與宣誓紀錄）</td><td data-label="閱讀與引用應有保留">注意參院轉錄偶有字詞同音誤植</td><td data-label="代表出處"><a href="senate-transcript-zh.html#turn-50">參院第 50 回合</a></td></tr><tr><td data-label="訊息類型">黃仁勳自承與前後改口</td><td data-label="兩場逐字稿可確認程度">可直接比對原文文字落差</td><td data-label="閱讀與引用應有保留">改口後之解釋（如拒開貨箱）仍屬單方轉述</td><td data-label="代表出處"><a href="house-transcript-zh.html#p234">眾院第 234 頁</a></td></tr><tr><td data-label="訊息類型">輝達全面守法／無洩密</td><td data-label="兩場逐字稿可確認程度">僅為黃仁勳單方口頭證詞</td><td data-label="閱讀與引用應有保留">裝置未完成數位鑑識，且無外部稽核報告</td><td data-label="代表出處"><a href="senate-transcript-zh.html#turn-28">參院第 28 回合</a></td></tr><tr><td data-label="訊息類型">Megaspeed 總額與實質控制</td><td data-label="兩場逐字稿可確認程度">屬尚未確認之未知邊界</td><td data-label="閱讀與引用應有保留">僅可並列多方估計，缺海關與經銷帳冊佐證</td><td data-label="代表出處"><a href="house-transcript-zh.html#p51">眾院第 51 頁</a></td></tr></tbody></table></div>
+<aside class="note"><p>重點：相隔 48 小時的兩份國會紀錄擺在一起，留下一個明確的查核落差：企業口頭上的「全面合規」與覆蓋 10 萬顆晶片的遙測軟體，還追不上流向第三方雲端與海外經銷商的實際算力。</p></aside>
+<p>後續真正決定走向的，將是 12 月 10 日後的參院書面質詢補件、12 月 17 日商務部長作證與否，以及那批至今未公開的實地訪查與行政部門審查原檔。</p>
+<hr>
+<h2 id="sec-7">製作說明</h2>
+<p>本導讀由 AI 模型協作完成，不是人類分析，未經人工逐句校稿：Antigravity CLI（Gemini 4 Neon）負責統籌規劃、撰寫主文與驗證流程，<code>flash</code> 代理負責兩場逐字稿平行翻譯與索引，<code>pro</code> 代理負責跨場比對、證據帳本定案與三段獨立審稿潤稿（全案未動用 Claude Opus），圖表由確定性 Python 腳本產生。眾院 253 頁中有 113 頁屬塗黑點陣影像經 OCR 還原並含 337 處遮罩標記，參院紀錄為自動語音轉錄且官網書面聲明未取得全文，詳細分工與原檔資訊見 README。</p>
+<p>完整譯文對照：<a href="house-transcript-zh.html">12/1 眾議院閉門作證 253 頁完整譯文（#p1–#p253）</a>｜<a href="senate-transcript-zh.html">12/3 參議院公開聽證會 52 回合完整譯文（#turn-01–#turn-52）</a></p>
+<hr>
+<h2 id="sec-8">來源清單</h2>
+<ul class="sources"><li>第一手原檔（眾議院聯席閉門訪談官方 PDF R2 修訂版）：<a href="https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf" target="_blank" rel="noopener noreferrer">HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf（2026-12-01 訪談／2026-12-04 公布）</a> — 本機唯讀副本 <code>1151209_nvidia_transcripts/2026-12-01_house_jensen-huang-closed-door-transcript_R2.pdf</code>（253 頁、<code>27,035,335 bytes</code>、SHA-256 <code>b9a3bc2133990fa19581e9087c138b1bc2fafb29d1ce0ea3ab0be2ac73c4e676</code>，其中 140 頁原生文字層、113 頁含 337 處塗黑遮罩點陣影像經 OCR 還原）；對應完整繁中譯文：<a href="house-transcript-zh.html">眾院譯文頁</a>。</li><li>眾議院官方發布新聞稿：<a href="https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview" target="_blank" rel="noopener noreferrer">美中戰略競爭特別委員會新聞稿</a>｜<a href="https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview" target="_blank" rel="noopener noreferrer">眾議院外交事務委員會新聞稿</a>。</li><li>第一手原檔（參議院公開聽證逐字稿轉錄）：<a href="https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/" target="_blank" rel="noopener noreferrer">TechPolicy.Press: Transcript of Nvidia CEO Jensen Huang&#x27;s Testimony Before the Senate Banking Committee (2026-12-03)</a> — 本機唯讀副本 <code>1151209_nvidia_transcripts/2026-12-03_senate-banking_jensen-huang-hearing_techpolicy.html</code>（<code>769,102 bytes</code>、SHA-256 <code>dccce68de214bf5e7b49a8f51e7c896d3fbc997fd22f9bb339f3f070e30087c5</code>，涵蓋 52 回合、1,527 段非空文字）；對應完整繁中譯文：<a href="senate-transcript-zh.html">參院譯文頁</a>。</li><li>參議院銀行委員會官方書面證詞連結：<a href="https://www.banking.senate.gov/download/huang-testimony-12-3-26" target="_blank" rel="noopener noreferrer">黃仁勳 2026-12-03 書面證詞 PDF</a>（本案未取得該書面全文，導讀以現場宣讀轉錄與議員質詢引述對照）。</li></ul>
+</article></main>
+<footer>
+<p>本頁為輝達執行長黃仁勳 2026 年 12 月 1 日美國眾議院閉門訪談與 12 月 3 日參議院公開聽證會之非官方中文深度導讀，原始逐字稿與版權歸美國國會相關委員會及 TechPolicy.Press 等原發布者所有。</p>
+<p>本導讀的分析、整理、翻譯與圖表皆由 AI 模型協作完成，不是人類分析，也沒有經過人工逐句校稿：主控規劃、撰文與驗證流程由 Antigravity CLI（Gemini 4 Neon）負責，兩場逐字稿平行翻譯與索引由 <code>flash</code> 代理執行，跨場矛盾比對、證據帳本定案與三段獨立審稿潤稿由 <code>pro</code> 代理執行，全案未動用 Claude Opus；雙版 SVG 圖表由確定性 Python 腳本產生，眾院 253 頁中有 113 頁塗黑影像經 macOS Vision OCR 還原並含 337 處遮罩標記。內容資料截至 2026-12-09。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img')||box.appendChild(document.createElement('img')), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js" integrity="sha384-WmdflGW9aGfoBdHc4rRyWzYuAjEmDwMdGdiPNacbwfGKxBW/SO6guzuQ76qjnSlr" crossorigin="anonymous" onerror="void 0"></script>
+<script>
+(function(){
+  if(typeof mermaid==='undefined')return;
+  try{
+    var dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+    mermaid.initialize({startOnLoad:false,securityLevel:'strict',theme:dark?'dark':'default',flowchart:{useMaxWidth:false,htmlLabels:true}});
+    var p=mermaid.run({querySelector:'pre.mermaid'});
+    if(p&&p.catch){p.catch(function(){});}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

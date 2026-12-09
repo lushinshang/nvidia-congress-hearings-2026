@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1138" width="640" height="1138" style="font-family:PingFang TC, Noto Sans TC, Heiti TC, Microsoft JhengHei, sans-serif">
+  <title>72 小時三場國會訊問時序與回饋鏈（手機版）</title>
+  <desc>2026 年 12 月 1 日至 3 日美國國會連續三場訊問時序與跨院回饋直式圖表</desc>
+  <defs>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f0a357"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="1138" fill="#0b1220"/>
+  <text x="36" y="56" fill="#f1f5f9" font-size="28" font-weight="700" text-anchor="start"><tspan x="36" dy="0">72 小時三場國會訊問時序與回饋鏈</tspan></text>
+  <text x="36" y="94" fill="#cbd5e1" font-size="22" font-weight="400" text-anchor="start"><tspan x="36" dy="0">2026-12-01 至 12-03：眾院兩日閉門交棒與</tspan><tspan x="36" dy="34">參院公開放大鏡</tspan></text>
+  <rect x="36" y="152" width="568" height="210" rx="14" fill="#131e33" stroke="#60a5fa" stroke-width="2"/>
+  <text x="60" y="194" fill="#93c5fd" font-size="25" font-weight="700" text-anchor="start"><tspan x="60" dy="0">Day 1：12/01 黃仁勳眾院閉門</tspan></text>
+  <text x="60" y="234" fill="#f1f5f9" font-size="22" font-weight="600" text-anchor="start"><tspan x="60" dy="0">253 頁：140 原生＋113 OCR</tspan></text>
+  <text x="60" y="272" fill="#fbbf24" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">146 次不記得／128 頁聯集</tspan></text>
+  <text x="60" y="310" fill="#cbd5e1" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">合規責任推給 Tim Teter</tspan></text>
+  <line x1="120" y1="362" x2="120" y2="412" stroke="#60a5fa" stroke-width="3" marker-end="url(#arrow-blue)"/>
+  <text x="144" y="396" fill="#93c5fd" font-size="22" font-weight="600" text-anchor="start"><tspan x="144" dy="0">眾院連夜彙整供詞清單</tspan></text>
+  <rect x="36" y="420" width="568" height="210" rx="14" fill="#17243d" stroke="#f0a357" stroke-width="2"/>
+  <text x="60" y="462" fill="#fbbf24" font-size="25" font-weight="700" text-anchor="start"><tspan x="60" dy="0">Day 2：12/02 Tim Teter 閉門</tspan></text>
+  <text x="60" y="502" fill="#f1f5f9" font-size="22" font-weight="600" text-anchor="start"><tspan x="60" dy="0">183 頁：172 原生＋11 OCR</tspan></text>
+  <text x="60" y="540" fill="#93c5fd" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">10 處直接援引昨日黃仁勳證詞</tspan></text>
+  <text x="60" y="578" fill="#cbd5e1" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">本人僅 5 頁不記得・106 次不知情</tspan></text>
+  <line x1="120" y1="630" x2="120" y2="680" stroke="#f0a357" stroke-width="3" marker-end="url(#arrow-amber)"/>
+  <text x="144" y="664" fill="#fbbf24" font-size="22" font-weight="600" text-anchor="start"><tspan x="144" dy="0">風聲轉傳與媒體簡報流出</tspan></text>
+  <rect x="36" y="688" width="568" height="210" rx="14" fill="#131e33" stroke="#34d399" stroke-width="2"/>
+  <text x="60" y="730" fill="#6ee7b7" font-size="25" font-weight="700" text-anchor="start"><tspan x="60" dy="0">Day 3：12/3 黃仁勳參院公開</tspan></text>
+  <text x="60" y="770" fill="#f1f5f9" font-size="22" font-weight="600" text-anchor="start"><tspan x="60" dy="0">52 回合・1,527 段・32,321 詞</tspan></text>
+  <text x="60" y="808" fill="#cbd5e1" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">Kim 與 Ricketts 謹慎稱據報導</tspan></text>
+  <text x="60" y="846" fill="#fca5a5" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">僅 H200 條款協商被誤作規則制定</tspan></text>
+  <rect x="36" y="934" width="568" height="96" rx="14" fill="#241922" stroke="#f87171" stroke-width="2"/>
+  <text x="60" y="976" fill="#fca5a5" font-size="22" font-weight="600" text-anchor="start"><tspan x="60" dy="0">交叉驗證紅線：</tspan><tspan x="60" dy="34">參議員當時未證實讀過 Teter 全文</tspan></text>
+  <text x="36" y="1086" fill="#cbd5e1" font-size="22" font-weight="400" text-anchor="start"><tspan x="36" dy="0">資料基準：12/01 與 12/2 眾院 PDF＋12/3 參院 ASR</tspan></text>
+</svg>

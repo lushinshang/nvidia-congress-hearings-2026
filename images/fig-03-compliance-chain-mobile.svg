@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1138" width="640" height="1138" style="font-family:PingFang TC, Noto Sans TC, Heiti TC, Microsoft JhengHei, sans-serif">
+  <title>輝達客戶導入斷層與合規通報架構（手機版）</title>
+  <desc>直式展示客戶導入、吹哨專線、法務長權責切割與事後雙軌改造</desc>
+  <defs>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f0a357"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="640" height="1138" fill="#0b1220"/>
+  <text x="36" y="54" fill="#f1f5f9" font-size="27" font-weight="700" text-anchor="start"><tspan x="36" dy="0">輝達客戶導入斷層與合規通報架構</tspan></text>
+  <text x="36" y="92" fill="#cbd5e1" font-size="22" font-weight="400" text-anchor="start"><tspan x="36" dy="0">業務拍板形象爭議・</tspan><tspan x="36" dy="34">法務退居被動建議與事後補強</tspan></text>
+  <rect x="36" y="146" width="568" height="152" rx="14" fill="#131e33" stroke="#60a5fa" stroke-width="2"/>
+  <text x="60" y="188" fill="#60a5fa" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">1. WWFO 業務團隊率先挑選</tspan></text>
+  <text x="60" y="232" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">Jay Puri 至 Nick Parker 主責</tspan></text>
+  <text x="60" y="268" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">先商業核配再送 GTC 審查</tspan></text>
+  <line x1="320" y1="298" x2="320" y2="326" stroke="#f0a357" stroke-width="3" marker-end="url(#arrow-amber)"/>
+  <rect x="36" y="332" width="568" height="184" rx="14" fill="#17243d" stroke="#f0a357" stroke-width="2"/>
+  <text x="60" y="374" fill="#f0a357" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">2. GTC 貿易合規 53 至 55 人</tspan></text>
+  <text x="60" y="418" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">Amy Papendorf 與 Mike Lutz 督導</tspan></text>
+  <text x="60" y="454" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">坦言不知是否備妥逐職務操作手冊</tspan></text>
+  <text x="60" y="490" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">無紅旗不上報・形象問題交還業務</tspan></text>
+  <line x1="320" y1="516" x2="320" y2="544" stroke="#f87171" stroke-width="3" marker-end="url(#arrow-amber)"/>
+  <rect x="36" y="550" width="568" height="158" rx="14" fill="#241922" stroke="#f87171" stroke-width="2"/>
+  <text x="60" y="592" fill="#f87171" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">3. NAVEX 匿名專線與稽核衝突</tspan></text>
+  <text x="60" y="636" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">零筆查實轉運・未收過 Megaspeed 舉報</tspan></text>
+  <text x="60" y="672" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">台灣業務 Denon Chang 案凸顯兼任誘因</tspan></text>
+  <line x1="320" y1="708" x2="320" y2="736" stroke="#475569" stroke-width="3" marker-end="url(#arrow-amber)"/>
+  <rect x="36" y="742" width="568" height="152" rx="14" fill="#131e33" stroke="#475569" stroke-width="2"/>
+  <text x="60" y="784" fill="#475569" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">4. 法務長權責切割邊界</tspan></text>
+  <text x="60" y="828" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">自居顧問不加入三人委員會投票</tspan></text>
+  <text x="60" y="864" fill="#f1f5f9" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">白宮聯繫自白自我資訊區隔</tspan></text>
+  <line x1="320" y1="894" x2="320" y2="922" stroke="#34d399" stroke-width="3" marker-end="url(#arrow-teal)"/>
+  <rect x="36" y="928" width="568" height="166" rx="14" fill="#112628" stroke="#34d399" stroke-width="2"/>
+  <text x="60" y="970" fill="#34d399" font-size="24" font-weight="700" text-anchor="start"><tspan x="60" dy="0">5. 風暴後始籌建雙軌制</tspan></text>
+  <text x="60" y="1014" fill="#fbbf24" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">遴選雙軌 CCO 與組建 GINS 情報團隊</tspan></text>
+  <text x="60" y="1050" fill="#fbbf24" font-size="22" font-weight="400" text-anchor="start"><tspan x="60" dy="0">醜聞前坦言當時沒有改革計畫</tspan></text>
+</svg>
